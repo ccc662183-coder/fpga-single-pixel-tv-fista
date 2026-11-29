@@ -1,0 +1,14 @@
+{
+  "input": "scheme B GUI gray",
+  "matched_pixels": 12288,
+  "hardware": "AX7020",
+  "total_cycles": 732673677,
+  "core_seconds_50mhz": 14.65347354,
+  "notes": "Archived FPGA result; readback checked offline against the corresponding golden. No new board run.",
+  "input_mode": "GRAYSCALE_TRIPLICATE",
+  "channel_cycles": {
+    "R": 244224559,
+    "G": 244224559,
+    "B": 244224559
+  }
+}

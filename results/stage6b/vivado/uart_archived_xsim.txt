@@ -1,0 +1,19 @@
+Archived Vivado 2019.2 simulate.log, selected result lines (not a new run).
+Original log warned fista_beta_q15.hex was not in the runtime directory; this one-outer-iteration test checks output x, not later momentum iterations.
+
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+PASS: RGBB firmware capability with version 1 and 3 channels
+PASS: incorrect first RGB channel packet rejected
+PASS: channel 0 -> 1024 measurements loaded via 17 CRC packets
+PASS: channel 1 -> 1024 measurements loaded via 17 CRC packets
+PASS: channel 2 -> 1024 measurements loaded via 17 CRC packets
+PASS: all 3072/3072 UART-loaded measurement WORDS bit-exact in FPGA input BRAM
+DIAG: core DONE ch=0 iter=0 core_busy_cycles=5430601 simtime=249032310000
+DIAG: core DONE ch=1 iter=0 core_busy_cycles=4749687 simtime=344231110000
+DIAG: core DONE ch=2 iter=0 core_busy_cycles=4469251 simtime=433821190000
+DIAG: settled terminal state done=1 failed=0 channel=2 mask=111 reason=0
+PASS: RGB independent FPGA 3x1 FISTA, status DONE, mask=111
+PASS: R/G/B outputs 12288/12288 bit-exact through 96 real UART response frames
+PASS: RGB soft clear and reload without resetting the UART PHY
+ALL TESTS PASSED: Stage-6B Scheme-B UART + REAL core 3x1 iteration

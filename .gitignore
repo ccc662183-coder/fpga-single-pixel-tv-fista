@@ -1,6 +1,7 @@
 # Vivado / XSim
 .Xil/
 vivado_project/
+scheduler_tb_project/
 *.cache/
 *.gen/
 *.runs/
@@ -42,6 +43,9 @@ stage5b_board_results/
 /stages/stage0_2_fixedpoint_package/stage0_2_fixedpoint/*_comparison.png
 /stages/stage6a_quality_opt_package/reports/
 /stages/stage6a_quality_opt_package/local_reports/
+/stages/stage6b_rgb_project/results/
+/stages/stage6b_rgb_project/reference/stage0_reference_64/data/*.png
+/stages/stage6b_rgb_hw_scheme_b/results/
 golden_vectors*.npz
 *.7z
 *.zip

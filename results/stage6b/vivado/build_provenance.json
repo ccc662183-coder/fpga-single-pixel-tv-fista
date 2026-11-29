@@ -1,0 +1,11 @@
+{
+  "tool": "Vivado 2019.2",
+  "part": "xc7z020clg400-2",
+  "top": "stage6b_rgb_autonomous_top",
+  "constraint_file": "stage5b_ax7020_50m_uart.xdc",
+  "constraint_sha256": "ecb00222c211cc4c53780e564945943b55860bd483bbd5c101a2343d600e542f",
+  "archived_bitstream_sha256": "e978ca4f8348ba2d0e8c8804f634453ae59e155ca442fda6e9a62a1675f6bf7f",
+  "archived_bitstream_bytes": 4045686,
+  "provenance": "Implementation write_bitstream succeeded; Vivado Hardware Manager log references this path when programming xc7z020_1. The board report identifies RGBB v1; it does not contain an onboard build hash.",
+  "bitstream_distributed": false
+}

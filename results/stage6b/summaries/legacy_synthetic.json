@@ -1,0 +1,10 @@
+{
+  "input": "legacy synthetic",
+  "matched_pixels": 12288,
+  "hardware": "AX7020",
+  "total_cycles": 520664347,
+  "core_seconds_50mhz": 10.41328694,
+  "notes": "Archived FPGA result; readback checked offline against the corresponding golden. No new board run.",
+  "psnr_db": 36.74923983535243,
+  "ssim": 0.9789392427213676
+}

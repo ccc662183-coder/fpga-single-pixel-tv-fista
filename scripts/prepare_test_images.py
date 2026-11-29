@@ -10,6 +10,7 @@ DESTINATIONS = (
     ROOT / 'stage0_2_fixedpoint_package/stage0_reference_64/data',
     ROOT / 'stage5d_single_pixel_gui/data/input_images',
     ROOT / 'stage6a_quality_opt_package/reference/stage0_reference_64/data',
+    ROOT / 'stage6b_rgb_project/reference/stage0_reference_64/data',
 )
 EXAMPLES = {
     'cat64': (data.chelsea, '414e9383ba81a5ea5d02112dfdfc1625664979962da4bfb7575b18ec8f24a3d6'),

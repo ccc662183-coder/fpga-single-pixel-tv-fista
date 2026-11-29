@@ -62,6 +62,10 @@ python run_additional_probes.py
 
 第一条实验只扫 λ，`--phase all` 另含迭代数与掩码敏感性。补充探针写入该阶段的本地 `reports/`；归档数据位于仓库顶层 `results/quality/`，不会被这些命令覆盖。保留该阶段工作目录下的冻结 Python 参考和黄金向量，结果不是 RTL 数值变更的验收依据。
 
+## Stage-6B（RGB 与双模式 GUI）
+
+参见[方案 B 技术与验证说明](stage6b-rgb.md)：含 Vivado 工程与三个仿真顶层、RGBB 协议、离线测试、真实上板以及 GUI 输入格式。旧 RGB 入口沿用 Stage-5B 固件，不与 RGBB v1 混用。
+
 ## 后续同步
 
-首发通过审核并设置远程后，从仓库根运行 `git status --short`、`git add -- <明确要提交的路径>`、`git diff --cached --stat`、`git commit -m "Add Stage-6A experiment"`、`git push`。不要用 `git add -f` 把本地数据或烧录文件绕过忽略规则。
+开始 Stage-6C 时，先用 `git status --short` 确认工作区干净，从已合并最新变更的 `main` 更新并创建 `feature/stage6c-...`。分离新阶段的源文件与实验记录，运行对应测试后，依次执行 `git add -- <明确要提交的路径>`、`git diff --cached --stat`、`git commit -m "Add Stage-6C experiment"`、`git push -u origin <分支>`。通过 Pull Request 审查；不要用 `git add -f` 绕过忽略规则。

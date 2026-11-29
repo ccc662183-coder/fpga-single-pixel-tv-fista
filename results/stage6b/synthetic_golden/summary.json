@@ -1,0 +1,64 @@
+{
+  "stage": "Stage-6B2",
+  "status": "PC_GOLDEN_VERIFIED_NO_BOARD_EXECUTION",
+  "source_file_name": "synthetic_rgb64.png",
+  "source_sha256": "880cce2691f5827624651b137bc38d2a49827e3a2d42925f539668aee9d1aa11",
+  "pipeline": "RGB split -> three independent low-sequency Hadamard measurements -> exact fixed-point TV-FISTA -> RGB merge",
+  "settings": {
+    "side": 64,
+    "measures_per_channel": 1024,
+    "operator": "W = H_4096 / 64, 2-D sequency-ranked low-order mask",
+    "measurement_order": "ascending row-major indices of Sylvester-order FWHT mask",
+    "measurement_format": "signed int32 S32.F11, two's-complement ASCII hex",
+    "output_format": "signed int16 Q5.11, two's-complement ASCII hex",
+    "tv_lambda_q11": 20,
+    "outer_iters": 40,
+    "tv_inner_iters": 35,
+    "core_clock_hz": 50000000,
+    "execution": "PC fixed-point reference ONLY; separate board test required"
+  },
+  "rgb_psnr_db": 36.74923983535243,
+  "rgb_direct_psnr_db": 29.634274883747587,
+  "rgb_ssim": 0.9789392427213676,
+  "per_channel": {
+    "R": {
+      "psnr_db": 34.22776657905083,
+      "direct_psnr_db": 26.78748898917643,
+      "ssim": 0.9768410479563162,
+      "measurement_count": 1024,
+      "output_count": 4096,
+      "final_min_q11": 304,
+      "final_max_q11": 1937,
+      "final_sum_q11": 3306816,
+      "pc_reference_time_seconds": 0.42806770000606775,
+      "hardware_match": null
+    },
+    "G": {
+      "psnr_db": 38.151702571758825,
+      "direct_psnr_db": 31.502086540178297,
+      "ssim": 0.9777493388916946,
+      "measurement_count": 1024,
+      "output_count": 4096,
+      "final_min_q11": 513,
+      "final_max_q11": 1696,
+      "final_sum_q11": 4039601,
+      "pc_reference_time_seconds": 0.4226758999284357,
+      "hardware_match": null
+    },
+    "B": {
+      "psnr_db": 39.85720807595512,
+      "direct_psnr_db": 33.36631803328124,
+      "ssim": 0.982227341316092,
+      "measurement_count": 1024,
+      "output_count": 4096,
+      "final_min_q11": 523,
+      "final_max_q11": 1275,
+      "final_sum_q11": 3818279,
+      "pc_reference_time_seconds": 0.38712590001523495,
+      "hardware_match": null
+    }
+  },
+  "pc_reference_runtime_seconds": 1.2378694999497384,
+  "board_validation": "NOT RUN - requires Stage-5D UART/board connection and three readbacks",
+  "input_note": "Simulated measurements computed from one RGB file, not physical optical measurements"
+}

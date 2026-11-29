@@ -1,8 +1,8 @@
 # 基于 FPGA 的压缩单像素成像与 TV-FISTA 迭代重建加速系统
 
-高性能计算单元课程项目。单像素成像用序列化的空间编码测量替代逐像素探测；在欠采样时，利用图像梯度的稀疏性约束恢复。项目把 **64×64 灰度图、25% Hadamard 测量、40×35 轮 TV-FISTA** 的重建放在 AX7020 的 PL 上运行，并用板端逐像素读回验证其定点行为。当前项目中的测量来自数字图像的模拟编码，**没有自建真实光学采集链路**。
+高性能计算单元课程项目。单像素成像用序列化的空间编码测量替代逐像素探测；在欠采样时，利用图像梯度的稀疏性约束恢复。项目把 **64×64 灰度和 RGB、每通道 25% Hadamard 测量、每通道 40×35 轮 TV-FISTA** 的重建放在 AX7020 的 PL 上运行，并用板端逐像素读回验证其定点行为。当前项目中的测量来自数字图像的模拟编码，**没有自建真实光学采集链路**。
 
-**English:** An FPGA accelerator for compressive single-pixel image reconstruction on the ALINX AX7020. The PL runs fixed-point TV-FISTA from digitally synthesized Hadamard measurements. Four physical-board reconstructions match their software fixed-point golden outputs bit for bit.
+**English:** An FPGA accelerator for 64×64 grayscale and RGB compressive image reconstruction on the ALINX AX7020. Scheme B autonomously schedules R, G and B on one fixed-point TV-FISTA core. Archived physical-board results match the software golden vectors bit for bit; the test measurements were generated digitally.
 
 ## 系统架构与算法
 
@@ -33,6 +33,8 @@
 | 5C | 四图真实 AX7020 验证；[板测证据](results/board)随 Stage-5B 系统归档，没有独立 5C RTL。 |
 | [5D](stages/stage5d_single_pixel_gui) | Python GUI；有 [GUI 历史上板导出](results/gui)，与 CLI 归档输出哈希一致。 |
 | [6A](stages/stage6a_quality_opt_package) | PC 定点参数搜索，开发中；[归档结果](results/quality)不代表 FPGA 已变更或上板通过。 |
+| [6B：RGB 顺序重建](stages/stage6b_rgb_project) | PC 分别提交三次旧 UART 任务；合成彩图与人物照片均已完成真实上板和定点黄金对拍。 |
+| [6B：方案 B](stages/stage6b_rgb_hw_scheme_b) | FPGA 自主调度三个通道、RGBB UART、灰度/RGB 双模式 GUI；RTL 仿真、实现及真实 AX7020 上板均有验证记录。 |
 
 核心 RTL 以 `tv_fista_top_q11` 为顶层，调度 `data_consistency_fista_q11` 和 `tv_prox64_bram_q11`；前者调用 `fwht_q11_stage2` / `fwht_inplace`，后者调用 `tv_dual_project_q11` 并使用单双端口 BRAM。Stage-5B 的 `stage5b_uart_fista_top` 外包 UART RX/TX、FIFO、分包、CRC 与事务控制。各阶段独立构建，不要把同名 RTL 加入同一个工程。另见 [复现指南](docs/reproduce.md) 和 [早期原型](history/README.md)。
 
@@ -60,7 +62,32 @@ Stage-4C 相对 Stage-3 的同工作量核心吞吐约 **2.31×**，核心时间
 
 **合计 16,384/16,384** 个读回像素，与软件定点黄金值精确相符。数据依赖的工作量使各图周期不同；bit-exact 验证不等于无损恢复原图。可用 `python scripts/verify_board_results.py` 离线重新对拍，或按复现指南重新跑板。
 
+### Stage-6B：RGB 自主调度
+
+PC 拆分 R/G/B，按同一掩码分别生成 1,024 个 Hadamard 测量；上板重建每通道执行 40×35 轮。PC 将三个读回灰度平面合成为彩色图，并逐通道与软件定点黄金比对。
+
+```text
+原方案：PC 分别发起 R、G、B 三次 LOAD → START → READ
+方案 B：PC 载入 3×1024 个测量值 → 一次 RGB START
+        PL：输入 BRAM → 调度 R → G → B（复用一套 TV-FISTA 核心）
+            → 结果 BRAM → 统一回读三通道 → PC 合成 RGB
+```
+
+方案 B 不使用三核心并行，也不宣称三倍计算加速。[合成彩图实板记录](results/stage6b/scheme_b_synthetic/board_report.json)显示 R/G/B 分别为 **191,673,749 / 169,716,957 / 159,273,641** 周期，累计 **520,664,347** 周期，约 **10.413 秒 @ 50 MHz**（不含 UART 和 PC 等待）。完成掩码为 `111`，三个通道共 **12,288/12,288** 个读回像素精确匹配。实现资源为 **5,182 LUT / 1,802 FF / 38 BRAM Tile / 4 DSP**（布局后报告）；布线后 **WNS +7.268 ns / WHS +0.081 ns / TNS = THS = 0**。详见[方案 B 技术与验证说明](docs/stage6b-rgb.md)。
+
 ## GUI 与复现
+
+推荐使用 Stage-6B 双模式 GUI。选择灰度或 RGB，打开本机图片或导入兼容的 Q11 测量数据，先生成 PC 黄金，再选择串口运行 FPGA。须烧录 **方案 B RGBB v1**，不能使用旧 Stage-5B 固件。灰度模式把同一向量复制三次，底层仍执行三次重建。
+
+```powershell
+Set-Location stages/stage6b_rgb_hw_scheme_b
+python -m pip install -r requirements_schemeB_gui.txt
+python stage6b_schemeB_gui.py
+```
+
+![双模式 GUI 本地截图，回放合成彩图真实 AX7020 历史记录](results/stage6b/gui_dual_mode.png)
+
+以下保留 Stage-5D 灰度 GUI 的复现入口（使用 Stage-5B 固件）：
 
 支持四图预设、用户图像模拟测量及外部定点测量导入；展示输入、直接反投影、板端重建与可用的黄金参考，导出协议状态、耗时、PSNR 和像素结果。自定义输入没有独立黄金结果时不声明 bit-exact。
 
@@ -80,6 +107,6 @@ python stage5d_gui.py
 
 ## 限制与路线
 
-- 当前为 64×64 灰度、固定掩码和 25% 采样。真实光学采集（DMD 图案时序、光电标定、差分测量）、RGB 彩色以及 128×128 硬件重建都未完成。
+- 已支持 64×64 灰度及 RGB、固定掩码和每通道 25% 采样；RGB 顺序重建和 FPGA 自主调度已上板。尚未完成 RGB 三核心并行方案 C、128×128 FPGA 重建、真实光学采集（DMD、光电标定、差分测量），也没有第三方真实光学数据通过独立验证的结论。
 - Stage-6A 的归档仅说明四张基准图上的软件趋势；后续用留出图像及真实测量验证泛化，再评估 RTL 的参数可配置化。改变 λ 会影响对偶更新中的常数关系，不能只替换一个数就沿用现有 PASS 结论。
 - 不提供 CPU 对照加速比；不把软件 PSNR/SSIM、模拟测量或离线 GUI 自检当作上板性能或光学验证。

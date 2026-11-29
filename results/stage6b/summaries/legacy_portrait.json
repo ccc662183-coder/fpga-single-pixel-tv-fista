@@ -1,0 +1,10 @@
+{
+  "input": "legacy portrait",
+  "matched_pixels": 12288,
+  "hardware": "AX7020",
+  "total_cycles": 652741435,
+  "core_seconds_50mhz": 13.0548287,
+  "notes": "Archived FPGA result; readback checked offline against the corresponding golden. No new board run.",
+  "psnr_db": 26.42045255254123,
+  "ssim": 0.9212601305211043
+}

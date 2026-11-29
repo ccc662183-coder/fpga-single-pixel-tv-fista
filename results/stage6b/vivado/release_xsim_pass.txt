@@ -1,0 +1,23 @@
+Vivado 2019.2 XSim rerun in the release checkout. Selected stdout lines.
+The real-core and UART RTL tests use 1 outer iteration per channel.
+No hardware programming or real-board inference was performed in this rerun.
+
+RELEASE RUN: tb_rgb_scheduler_stub
+PASS: autonomous R->G->B; total busy cycles=12; R/G/B=4/4/4
+PASS: R/G/B 12288/12288 outputs exact, channel-major buffer and readout
+ALL TESTS PASSED: RGB Scheme-B three-channel scheduler (synthetic compute only)
+RELEASE RUN: tb_rgb_scheduler_real_one_iter
+PASS: 3 RGB channels with REAL Stage-4C core, one outer x35 inner, 12288/12288 bit-exact
+PASS: autonomous scheduler R/G/B cycles 5430601 4749687 4469251 total=14649539
+ALL TESTS PASSED: Stage-6B Scheme-B real-core 3x1-iteration XSim
+RELEASE RUN: tb_stage6b_rgb_uart_one_iter
+PASS: RGBB firmware capability with version 1 and 3 channels
+PASS: incorrect first RGB channel packet rejected
+PASS: channel 0 -> 1024 measurements loaded via 17 CRC packets
+PASS: channel 1 -> 1024 measurements loaded via 17 CRC packets
+PASS: channel 2 -> 1024 measurements loaded via 17 CRC packets
+PASS: all 3072/3072 UART-loaded measurement WORDS bit-exact in FPGA input BRAM
+PASS: RGB independent FPGA 3x1 FISTA, status DONE, mask=111
+PASS: R/G/B outputs 12288/12288 bit-exact through 96 real UART response frames
+PASS: RGB soft clear and reload without resetting the UART PHY
+ALL TESTS PASSED: Stage-6B Scheme-B UART + REAL core 3x1 iteration
