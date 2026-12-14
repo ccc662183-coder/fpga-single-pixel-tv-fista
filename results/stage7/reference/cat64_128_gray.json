@@ -1,0 +1,15 @@
+{
+  "status": "PC_REFERENCE_ONLY",
+  "mode": "GRAY",
+  "side": 128,
+  "measurement_count_per_channel": 4096,
+  "measurement_ratio": 0.25,
+  "lambda_q11": 20,
+  "outer_iters": 40,
+  "tv_inner_steps": 35,
+  "FWHT_normalization_shift": 7,
+  "combined_metrics": {
+    "psnr_db": 35.67492423823754,
+    "ssim": 0.9624602012308974
+  }
+}

@@ -1,0 +1,24 @@
+[stage8_rgb128_autonomous_top_utilization_synth.rpt]
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Thu Dec 10 16:40:38 2026
+| Design       : stage8_rgb128_autonomous_top
+| Device       : 7z020clg400-2
+| Design State : Synthesized
+| Slice LUTs*                | 14096 |     0 |     53200 | 26.50 |
+|   LUT as Memory            |  8780 |     0 |     17400 | 50.46 |
+| Slice Registers            |  2019 |     0 |    106400 |  1.90 |
+| Block RAM Tile    |  136 |     0 |       140 | 97.14 |
+|   RAMB36/FIFO*    |  136 |     0 |       140 | 97.14 |
+| DSPs           |    4 |     0 |       220 |  1.82 |
+
+[synth_1/runme.log]
+|Module Name                        | RTL Object            | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 |
+|u_rgb/u_compute                    | x_mem_reg             | 16 K x 16(READ_FIRST)  | W |   | 16 K x 16(WRITE_FIRST) |   | R | Port A and B     | 0      | 8      |
+|u_rgb                              | measurements_reg      | 16 K x 32(READ_FIRST)  | W |   | 16 K x 32(WRITE_FIRST) |   | R | Port A and B     | 0      | 16     |
+|u_rgb                              | pixels_b_reg          | 16 K x 16(READ_FIRST)  | W |   | 16 K x 16(WRITE_FIRST) |   | R | Port A and B     | 0      | 8      |
+|u_rgb                              | pixels_g_reg          | 16 K x 16(READ_FIRST)  | W |   | 16 K x 16(WRITE_FIRST) |   | R | Port A and B     | 0      | 8      |
+|u_rgb                              | pixels_r_reg          | 16 K x 16(READ_FIRST)  | W |   | 16 K x 16(WRITE_FIRST) |   | R | Port A and B     | 0      | 8      |
+|16    |RAMB36E1   |    56|
+|17    |RAMB36E1_1 |    56|
+|18    |RAMB36E1_2 |    16|
+|19    |RAMB36E1_3 |     8|

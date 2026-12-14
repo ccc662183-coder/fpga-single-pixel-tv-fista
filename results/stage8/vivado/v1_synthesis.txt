@@ -1,0 +1,24 @@
+[stage8_rgb128_autonomous_top_utilization_synth.rpt]
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Thu Dec 10 15:33:44 2026
+| Design       : stage8_rgb128_autonomous_top
+| Device       : 7z020clg400-2
+| Design State : Synthesized
+| Slice LUTs*                | 24419 |     0 |     53200 |  45.90 |
+|   LUT as Memory            | 17548 |     0 |     17400 | 100.85 |
+| Slice Registers            |  2204 |     0 |    106400 |   2.07 |
+| Block RAM Tile    |  136 |     0 |       140 | 97.14 |
+|   RAMB36/FIFO*    |  136 |     0 |       140 | 97.14 |
+| DSPs           |    4 |     0 |       220 |  1.82 |
+
+[synth_1/runme.log]
+|Module Name                        | RTL Object            | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 |
+|u_rgb                              | pixels_reg            | 64 K x 16(READ_FIRST)  | W |   | 64 K x 16(WRITE_FIRST) |   | R | Port A and B     | 0      | 32     |
+|u_rgb                              | measurements_reg      | 16 K x 32(READ_FIRST)  | W |   | 16 K x 32(WRITE_FIRST) |   | R | Port A and B     | 0      | 16     |
+|u_rgb/u_compute                    | x_mem_reg        | Implied        | 16 K x 16            | RAM128X1D x 2048	             |
+|17    |RAMB36E1   |    56|
+|18    |RAMB36E1_1 |    24|
+|19    |RAMB36E1_2 |    16|
+|20    |RAMB36E1_3 |    16|
+|21    |RAMB36E1_4 |    16|
+|22    |RAMB36E1_5 |     8|

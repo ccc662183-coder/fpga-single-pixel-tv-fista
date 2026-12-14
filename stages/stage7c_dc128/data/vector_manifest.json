@@ -1,0 +1,99 @@
+{
+  "source": "Stage-7A software golden; signed Q5.11, no postclip for INIT/PROJECT",
+  "points": 16384,
+  "measurements": 4096,
+  "mask_count": 4096,
+  "cases": {
+    "cat": [
+      {
+        "file": "cat_meas.mem",
+        "n": 4096,
+        "min": -5107,
+        "max": 122834,
+        "sha256": "6cafc00acc1dc193216088fb9c58f2e95433f86618892c30cae8c8bc4bca7961"
+      },
+      {
+        "file": "cat_z.mem",
+        "n": 16384,
+        "min": 0,
+        "max": 1542,
+        "sha256": "83c50684843f208236a3d9c67a6aee46702692a92e0a5f22b7f5c106565b9cc9"
+      },
+      {
+        "file": "cat_init_expected.mem",
+        "n": 16384,
+        "min": -5,
+        "max": 1562,
+        "sha256": "b82f5e262de8a12e26561fbca6d7a631ad44ec81814be0da0f1772cde0a685e5"
+      },
+      {
+        "file": "cat_project_expected.mem",
+        "n": 16384,
+        "min": 0,
+        "max": 1542,
+        "sha256": "83c50684843f208236a3d9c67a6aee46702692a92e0a5f22b7f5c106565b9cc9"
+      }
+    ],
+    "rocket": [
+      {
+        "file": "rocket_meas.mem",
+        "n": 4096,
+        "min": -14313,
+        "max": 62670,
+        "sha256": "41825a9f4a4a4ae1c0191b5a6688435ba2b2149fbc7ab76754e5c30a709000bb"
+      },
+      {
+        "file": "rocket_z.mem",
+        "n": 16384,
+        "min": 64,
+        "max": 2048,
+        "sha256": "7d406418dd131e67e28078bf78b93371c4424fefbb1644390f190e5f8e5cccc3"
+      },
+      {
+        "file": "rocket_init_expected.mem",
+        "n": 16384,
+        "min": 101,
+        "max": 2019,
+        "sha256": "2a9d8a4a17f82b71e122075c83c53fa70250dd0cf7775b37af9e7b0532f6ef6f"
+      },
+      {
+        "file": "rocket_project_expected.mem",
+        "n": 16384,
+        "min": 64,
+        "max": 2048,
+        "sha256": "7d406418dd131e67e28078bf78b93371c4424fefbb1644390f190e5f8e5cccc3"
+      }
+    ],
+    "rgb_r": [
+      {
+        "file": "rgb_r_meas.mem",
+        "n": 4096,
+        "min": -18449,
+        "max": 103330,
+        "sha256": "633101645446110f9566b9af53229602ab452ae4593a39eeff5213c9f7c134a9"
+      },
+      {
+        "file": "rgb_r_z.mem",
+        "n": 16384,
+        "min": 112,
+        "max": 2048,
+        "sha256": "b07357f8ad5d817fbdd324762a8268910a74b08fa8788441045aa4be047b433d"
+      },
+      {
+        "file": "rgb_r_init_expected.mem",
+        "n": 16384,
+        "min": 144,
+        "max": 1987,
+        "sha256": "08383df7d071c9ada329e55ff711fb104bdf777e9e25d3b1722fa48561aa5d6f"
+      },
+      {
+        "file": "rgb_r_project_expected.mem",
+        "n": 16384,
+        "min": 112,
+        "max": 2048,
+        "sha256": "b07357f8ad5d817fbdd324762a8268910a74b08fa8788441045aa4be047b433d"
+      }
+    ]
+  },
+  "NO_RTL_VERIFICATION_CLAIM": true
+}

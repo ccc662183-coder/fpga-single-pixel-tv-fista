@@ -1,0 +1,54 @@
+{
+  "stage": "Stage-8 RGB128 FPGA autonomous scheduler",
+  "source": "REAL UART",
+  "firmware": "RGB8 v1",
+  "pixel_dimensions": [
+    128,
+    128,
+    3
+  ],
+  "measurement_words": 12288,
+  "load_packets": 198,
+  "read_packets": 384,
+  "uart_bps": 1000000,
+  "clock_hz": 50000000,
+  "one_rgb_start": true,
+  "fpga_internal_channel_sequence": [
+    "R",
+    "G",
+    "B"
+  ],
+  "outer_each": 40,
+  "tv_inner_each": 35,
+  "lambda_q11": 20,
+  "fpga_final_status": {
+    "ready": false,
+    "busy": false,
+    "done": true,
+    "failed": false,
+    "data_ready": true,
+    "active_channel": 2,
+    "loaded": 12288,
+    "completed_mask": 7,
+    "outer_index": 39,
+    "core_cycles_total": 1796251151,
+    "channel_cycles": {
+      "R": 625261483,
+      "G": 588631851,
+      "B": 582357817
+    }
+  },
+  "core_cycles_total": 1796251151,
+  "core_s_total": 35.92502302,
+  "load_s": 1.0570408999919891,
+  "read_s": 1.3963484999840148,
+  "session_s": 38.39573690004181,
+  "sha256_output": {
+    "R": "51b4b486dd7d818091e154d9adb21e10ac9a4686093fee524cb39495dd56590d",
+    "G": "6d8c9d2768a20b3b0cc498725a22359cbe94f0600ebe72821b3a203d231bb960",
+    "B": "4cd6ffefb2821868c696d18675cb2a3f577c774ea094541d3db19e9f9bfccbd3"
+  },
+  "matched_components": 49152,
+  "all_golden_exact": true,
+  "note": "PC generates synthetic Hadamard measurements; PL does all TV-FISTA reconstruction; no physical optical acquisition."
+}

@@ -1,0 +1,40 @@
+{
+  "stage": "7F",
+  "validation": "real FPGA output compared against Stage-7A Q11 goldens",
+  "dataset": "cat",
+  "pixel_size": [
+    128,
+    128
+  ],
+  "measurement_count": 4096,
+  "pixel_count": 16384,
+  "outer_iterations": 40,
+  "tv_inner_steps": 35,
+  "FPGA_clock_hz": 50000000,
+  "final_state": {
+    "ready": true,
+    "busy": false,
+    "done": true,
+    "range_error": false,
+    "protocol_error": false,
+    "outer_index": 39,
+    "completed_outer_iterations": 40,
+    "loaded": 4096,
+    "compute_cycles": 958691021,
+    "uart_crc_errors": 0
+  },
+  "compute_time_50mhz_s": 19.17382042,
+  "timing": {
+    "upload_s": 0.33407240000008187,
+    "compute_wall_s": 19.32724529999996,
+    "download_s": 0.43592660000001615,
+    "wall_total_s": 20.304659799999968
+  },
+  "output_sha256": "3814a91683750f2f78a5a9b4f09af47768d0c1a056fb67faf09d5dd60cebd7d9",
+  "timestamp_local": "2026-12-02T16:18:20",
+  "physical_optical_measurements": false,
+  "note": "PC-generated Hadamard measurements supplied to independent PL TV-FISTA RTL",
+  "match_count": 16384,
+  "mismatch_count": 0,
+  "all_pass": true
+}

@@ -1,0 +1,53 @@
+{
+  "basis": "Stage7A full 40x35 vs new first 1x35 fixed-point reference; Stage7C and Stage7D RTL frozen",
+  "images": {
+    "cat": {
+      "iter1_sum": 15722980,
+      "iter1_min": 51,
+      "iter1_max": 1533,
+      "meas_count": 4096,
+      "first_iter_px": {
+        "iter": 1,
+        "input_min": -4,
+        "input_max": 1563,
+        "x_min": 51,
+        "x_max": 1533,
+        "tv_max_abs_dual": 2048,
+        "z_min": 51,
+        "z_max": 1533
+      }
+    },
+    "rocket": {
+      "iter1_sum": 8021910,
+      "iter1_min": 136,
+      "iter1_max": 1970,
+      "meas_count": 4096,
+      "first_iter_px": {
+        "iter": 1,
+        "input_min": 102,
+        "input_max": 2020,
+        "x_min": 136,
+        "x_max": 1970,
+        "tv_max_abs_dual": 2048,
+        "z_min": 136,
+        "z_max": 1970
+      }
+    },
+    "rgb_r": {
+      "iter1_sum": 13226213,
+      "iter1_min": 193,
+      "iter1_max": 1945,
+      "meas_count": 4096,
+      "first_iter_px": {
+        "iter": 1,
+        "input_min": 145,
+        "input_max": 1988,
+        "x_min": 193,
+        "x_max": 1945,
+        "tv_max_abs_dual": 2048,
+        "z_min": 193,
+        "z_max": 1945
+      }
+    }
+  }
+}

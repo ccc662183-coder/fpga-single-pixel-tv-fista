@@ -1,0 +1,52 @@
+[tb_stage7b_fwht128]
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+PASS: case 0: raw 16384/16384 exact, >>>7 16384/16384 exact, cycles=458753
+PASS: case 1: raw 16384/16384 exact, >>>7 16384/16384 exact, cycles=458753
+PASS: case 2: raw 16384/16384 exact, >>>7 16384/16384 exact, cycles=458753
+PASS: case 3: raw 16384/16384 exact, >>>7 16384/16384 exact, cycles=458753
+PASS: case 4: raw 16384/16384 exact, >>>7 16384/16384 exact, cycles=458753
+ALL TESTS PASSED: Stage-7B 16384-point FWHT raw+normalized (5 cases, 163840 values checked)
+
+[tb_stage7c_dc128]
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+PASS: case 0:           INIT W'y 16384/16384 exact, cycles=557060
+PASS: case 0: PROJECT z-W'(Wz-y) 16384/16384 exact, cycles=1015815
+PASS: case 1:           INIT W'y 16384/16384 exact, cycles=557060
+PASS: case 1: PROJECT z-W'(Wz-y) 16384/16384 exact, cycles=1015815
+PASS: case 2:           INIT W'y 16384/16384 exact, cycles=557060
+PASS: case 2: PROJECT z-W'(Wz-y) 16384/16384 exact, cycles=1015815
+ALL TESTS PASSED: Stage-7C 128x128 init+data-consistency (3 cases, 98304 values checked)
+
+[tb_stage7d_tv128]
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+PASS: Stage-7D case=0 inner=1 TV prox 16384/16384 exact, cycles=454921
+PASS: Stage-7D case=1 inner=1 TV prox 16384/16384 exact, cycles=450683
+PASS: Stage-7D case=2 inner=1 TV prox 16384/16384 exact, cycles=440309
+ALL TESTS PASSED: Stage-7D 128x128 TV Prox inner=1 cases=3 values=49152
+
+[tb_stage7d_tv128_full35]
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+PASS: Stage-7D case=0 inner=35 TV prox 16384/16384 exact, cycles=24259095
+ALL TESTS PASSED: Stage-7D 128x128 TV Prox inner=35 cases=1 values=16384
+
+[tb_stage7e_cat_one]
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+PASS: Stage-7E case=0 outer=1 inner=35 output 16384/16384 exact, cycles=25020127 min=51 max=1533 sum=15722980
+ALL TESTS PASSED: Stage-7E integrated FISTA 128x128 case=0 outer=1 inner=35 values=16384
+
+[tb_stage7f_uart128_one]
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+PASS: SP7F capability 128x128, meas4096, pixels16384, one outer
+PASS: nonzero first LOAD chunk rejected
+PASS: 66 CRC LOAD frames, 4096/4096 measurements ACKed
+PASS: 4096/4096 FPGA measurement BRAM words bit-exact
+PASS: FPGA real integrated core 1x35 done, cycles=25020127
+PASS: 128 READ frames x 256B, 16384/16384 output pixels exact with UART CRC
+PASS: core RESET preserves UART link and clears loaded state
+ALL TESTS PASSED: Stage-7F real UART 128x128 integrated core 1x35, 4096 measurements and 16384 pixels

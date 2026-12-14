@@ -1,6 +1,6 @@
 # 复现指南
 
-每个阶段在 `stages/` 下保有原来的内部目录关系。`<checkout>` 表示克隆后的仓库根。原阶段说明中的旧绝对路径已去标识，以本文命令为准；COM 口号按设备管理器实际显示填写。没有改动 RTL、Testbench、Tcl、XDC 或冻结 Python 算法。
+每个阶段在 `stages/` 下保有原来的内部目录关系。`<checkout>` 表示克隆后的仓库根。原阶段说明中的旧绝对路径已去标识，以本文命令为准；COM 口号按设备管理器实际显示填写。各阶段独立构建。Stage-7/8 发布时对仿真延时和路径的调整见下文。
 
 ## 软件与黄金向量
 
@@ -66,6 +66,10 @@ python run_additional_probes.py
 
 参见[方案 B 技术与验证说明](stage6b-rgb.md)：含 Vivado 工程与三个仿真顶层、RGBB 协议、离线测试、真实上板以及 GUI 输入格式。旧 RGB 入口沿用 Stage-5B 固件，不与 RGBB v1 混用。
 
+## Stage-7/8 与四模式 GUI
+
+[128×128 指南](stage7-8.md)包含软件回归、XSim 顶层、Vivado 建工程、资源与板测证据。[四模式 GUI](../stages/four_mode_fpga_gui_v1_1/README.md)提供固件表与启动方法。保留的 [Stage-7F 灰度 GUI](../stages/Stage7F_128x128_GUI) 需要先从仓库根运行 `python scripts/prepare_test_images.py`，然后进入 GUI 目录安装 `requirements.txt`，运行 `python scripts/self_test_stage7f_gui.py` 与 `python stage7f_gui.py`，搭配 SP7F v1。
+
 ## 后续同步
 
-开始 Stage-6C 时，先用 `git status --short` 确认工作区干净，从已合并最新变更的 `main` 更新并创建 `feature/stage6c-...`。分离新阶段的源文件与实验记录，运行对应测试后，依次执行 `git add -- <明确要提交的路径>`、`git diff --cached --stat`、`git commit -m "Add Stage-6C experiment"`、`git push -u origin <分支>`。通过 Pull Request 审查；不要用 `git add -f` 绕过忽略规则。
+在发布副本中执行 `git status --short` 和 `git pull --ff-only origin main`。按阶段复制筛选后的文件并复测，明确指定 `git add -- <文件或目录>`，用 `git diff --cached --stat` 和 `git diff --cached` 检查清单、路径与敏感信息。确认后用 `git commit -m "Describe the new stage"`、`git push origin main` 提交。若远端分叉，先核对新提交和冲突。

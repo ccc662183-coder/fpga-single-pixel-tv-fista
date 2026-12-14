@@ -1,0 +1,159 @@
+{
+  "description": "Stage-7B 16384 point signed S32.F11 FWHT bit-exact vectors, PC generated",
+  "frequency": "50MHz design clock",
+  "log2_points": 14,
+  "points": 16384,
+  "cases": {
+    "cat128_q11": {
+      "files": [
+        {
+          "name": "cat128_q11_input.mem",
+          "sha256": "16b95e87b021b883515af74cf00cafa07fdca5d787a9d7d65ad584c49e535210",
+          "count": 16384,
+          "minimum": 0,
+          "maximum": 1542,
+          "sum": 15722781
+        },
+        {
+          "name": "cat128_q11_raw.mem",
+          "sha256": "7b3376d02716c2140e1ac95fd254e2bb928bd834c3458a6370bdb76b4f6ec62c",
+          "count": 16384,
+          "minimum": -653613,
+          "maximum": 15722781,
+          "sum": 16580608
+        },
+        {
+          "name": "cat128_q11_norm.mem",
+          "sha256": "ccdf2dcd80656500db45b42d4ffc290e0e151c2e305112ef58337a754cc7af0b",
+          "count": 16384,
+          "minimum": -5107,
+          "maximum": 122834,
+          "sum": 121283
+        }
+      ],
+      "normalization": "arithmetic >>> 7",
+      "reference": "row-column Stage-7A crosscheck"
+    },
+    "signed_random": {
+      "files": [
+        {
+          "name": "signed_random_input.mem",
+          "sha256": "7e36d565d7608526054a63dd0162ef07d5e2bd789f583452f2e7e971a09fe3f1",
+          "count": 16384,
+          "minimum": -2048,
+          "maximum": 2048,
+          "sum": -57741
+        },
+        {
+          "name": "signed_random_raw.mem",
+          "sha256": "5052e7294ea4eaa310127951df66e61bcabb60854afcd1ec0db3be18217e625a",
+          "count": 16384,
+          "minimum": -605109,
+          "maximum": 618337,
+          "sum": -4882432
+        },
+        {
+          "name": "signed_random_norm.mem",
+          "sha256": "4be67f0c0d278a772ac90f853fd073e6c4e01fc1a1cdd6d1015aa0220e7866ef",
+          "count": 16384,
+          "minimum": -4728,
+          "maximum": 4830,
+          "sum": -46342
+        }
+      ],
+      "normalization": "arithmetic >>> 7",
+      "reference": "row-column Stage-7A crosscheck"
+    },
+    "negative_impulses": {
+      "files": [
+        {
+          "name": "negative_impulses_input.mem",
+          "sha256": "befe10abd542910c5bc843c1d6ae57bd7d4950d083867259c165a0316feb1fdf",
+          "count": 16384,
+          "minimum": -4096,
+          "maximum": 1024,
+          "sum": -3072
+        },
+        {
+          "name": "negative_impulses_raw.mem",
+          "sha256": "dd6c75b7b014c0ff3cf088637330e28357c7c17e2593d0b49aedb24f03dd0885",
+          "count": 16384,
+          "minimum": -5120,
+          "maximum": 5120,
+          "sum": 0
+        },
+        {
+          "name": "negative_impulses_norm.mem",
+          "sha256": "82a0f143937d2fb553398efddf27ca842a04a48b2c9d6e42d49aa84d71592c6d",
+          "count": 16384,
+          "minimum": -40,
+          "maximum": 40,
+          "sum": 0
+        }
+      ],
+      "normalization": "arithmetic >>> 7",
+      "reference": "independent 1D butterfly"
+    },
+    "constant_neg7": {
+      "files": [
+        {
+          "name": "constant_neg7_input.mem",
+          "sha256": "b0d7a2c32a7811fb5cfb28e257f9fb538246e3a752b6cfed4aba2d097ce02d98",
+          "count": 16384,
+          "minimum": -7,
+          "maximum": -7,
+          "sum": -114688
+        },
+        {
+          "name": "constant_neg7_raw.mem",
+          "sha256": "8ce19ce51d30d6da6f464bcb636ca13a6427bd00a68281e3f753c36a46c8023f",
+          "count": 16384,
+          "minimum": -114688,
+          "maximum": 0,
+          "sum": -114688
+        },
+        {
+          "name": "constant_neg7_norm.mem",
+          "sha256": "68021e3c673cb5913809f38089f8a2b95b76569e63110947b955eb8bbea69729",
+          "count": 16384,
+          "minimum": -896,
+          "maximum": 0,
+          "sum": -896
+        }
+      ],
+      "normalization": "arithmetic >>> 7",
+      "reference": "independent 1D butterfly"
+    },
+    "checker_pm2048": {
+      "files": [
+        {
+          "name": "checker_pm2048_input.mem",
+          "sha256": "1422c17ed11f497f7cf9c657fc7aa95062962e586204f09a2ad6610bd5d4c7eb",
+          "count": 16384,
+          "minimum": -2048,
+          "maximum": 2048,
+          "sum": 0
+        },
+        {
+          "name": "checker_pm2048_raw.mem",
+          "sha256": "cfc2bea73233812e7a48d77c6509a5cbeca223bd4c452b68ee1ba05083ca67a2",
+          "count": 16384,
+          "minimum": -33554432,
+          "maximum": 0,
+          "sum": -33554432
+        },
+        {
+          "name": "checker_pm2048_norm.mem",
+          "sha256": "0fa289c43d080d74c5976730745535765d72d67f9b56a4bbfb062b703e2a1b9f",
+          "count": 16384,
+          "minimum": -262144,
+          "maximum": 0,
+          "sum": -262144
+        }
+      ],
+      "normalization": "arithmetic >>> 7",
+      "reference": "independent 1D butterfly"
+    }
+  },
+  "no_hardware_pass_claim": true
+}

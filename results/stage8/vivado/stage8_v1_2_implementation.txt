@@ -1,0 +1,42 @@
+[stage8_rgb128_autonomous_top_utilization_placed.rpt]
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Thu Dec 10 16:41:57 2026
+| Design       : stage8_rgb128_autonomous_top
+| Device       : 7z020clg400-2
+| Design State : Fully Placed
+| Slice LUTs                 | 13804 |     0 |     53200 | 25.95 |
+|   LUT as Memory            |  8780 |     0 |     17400 | 50.46 |
+| Slice Registers            |  2019 |     0 |    106400 |  1.90 |
+| Slice Registers                            | 2019 |     0 |    106400 |  1.90 |
+| Block RAM Tile    |  136 |     0 |       140 | 97.14 |
+|   RAMB36/FIFO*    |  136 |     0 |       140 | 97.14 |
+| DSPs           |    4 |     0 |       220 |  1.82 |
+
+[stage8_rgb128_autonomous_top_timing_summary_routed.rpt]
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Thu Dec 10 16:42:56 2026
+| Design       : stage8_rgb128_autonomous_top
+| Device       : 7z020-clg400
+| Speed File   : -2  PRODUCTION 1.11 2014-09-11
+| Design Timing Summary
+ There are 0 register/latch pins with no clock.
+ There are 0 pins that are not constrained for maximum delay.
+ There are 2 input ports with no input delay specified. (HIGH)
+ There is 1 port with no output delay specified. (HIGH)
+ There are 0 combinational loops in the design.
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------
+      5.727        0.000                      0                77796        0.066        0.000                      0                77796        8.870        0.000                       0                 11008
+All user specified timing constraints are met.
+sys_clk_50m  {0.000 10.000}     20.000          50.000
+
+[impl_1/runme.log]
+WARNING: [DRC REQP-1839] RAMB36 async control check: The RAMB36E1 u_rgb/measurements_reg_0 has an input control pin u_rgb/measurements_reg_0/ADDRARDADDR[10] (net: u_rgb/measurements_reg_0_0[9]) which is driven by a register (uploaded_total_reg[9]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+WARNING: [DRC ZPS7-1] PS7 block required: The PS7 cell must be used in this Zynq design in order to enable correct default configuration.
+WARNING: [DRC DPIP-1] Input pipelining: DSP u_rgb/u_compute/momentum_product input u_rgb/u_compute/momentum_product/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+WARNING: [DRC DPOP-1] PREG Output pipelining: DSP u_rgb/u_compute/momentum_product output u_rgb/u_compute/momentum_product/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+WARNING: [DRC DPOP-2] MREG Output pipelining: DSP u_rgb/u_compute/momentum_product multiplier stage u_rgb/u_compute/momentum_product/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+INFO: [Vivado 12-3199] DRC finished with 0 Errors, 29 Warnings
+INFO: [Vivado 12-1842] Bitgen Completed Successfully.
+22 Infos, 29 Warnings, 0 Critical Warnings and 0 Errors encountered.
+write_bitstream completed successfully

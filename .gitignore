@@ -60,3 +60,15 @@ credentials.json
 .gh/
 local_data/
 *.local.json
+# Stage-7 / Stage-8 / GUI local builds, settings and user data
+vivado_realcore_one/
+vivado_scheduler_stub/
+vivado_uart_one/
+/stages/stage7a_128_reference/data/input/
+/stages/Stage7F_128x128_GUI/data/input_images/
+/stages/stage7*/results/
+/stages/Stage7F_128x128_GUI/results/
+/stages/stage8*/results/
+/stages/four_mode_fpga_gui_v1_1/results/
+/stages/four_mode_fpga_gui_v1_1/gui_settings.json
+stage5a_link_results.json

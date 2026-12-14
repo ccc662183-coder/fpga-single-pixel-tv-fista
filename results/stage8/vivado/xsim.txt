@@ -1,0 +1,32 @@
+[tb_rgb128_scheduler_stub]
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+PASS: scheduler automatically completed channels R/G/B (one start)
+PASS: 12288 input words, 49152 output pixels (synthetic compute stub), all addresses exact
+PASS: independent channel cycle accounting and final mask 111
+ALL TESTS PASSED: Stage-8 scheduler STUB ONLY (NOT REAL TV-FISTA)
+
+[tb_stage8_rgb128_real_one_iter]
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+PASS: 3 RGB channels with REAL Stage-7E core, one outer x35 inner, 49152/49152 bit-exact
+PASS: autonomous scheduler R/G/B cycles 17596009 16042587 15662753 total=49301349
+ALL TESTS PASSED: Stage-8 RGB128 real-core 3x1-iteration XSim
+
+[tb_stage8_rgb128_uart_one_iter]
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+PASS: RGB8 firmware capability with version 1 and 3 channels
+PASS: incorrect first RGB channel packet rejected
+PASS: channel 0 -> 4096 measurements loaded via 66 CRC packets
+PASS: channel 1 -> 4096 measurements loaded via 66 CRC packets
+PASS: channel 2 -> 4096 measurements loaded via 66 CRC packets
+PASS: all 12288/12288 UART-loaded measurement WORDS bit-exact in FPGA input BRAM
+DIAG: core DONE ch=0 iter=0 core_busy_cycles=17596009 simtime=899963610000
+DIAG: core DONE ch=1 iter=0 core_busy_cycles=16042587 simtime=1221634810000
+DIAG: core DONE ch=2 iter=0 core_busy_cycles=15662753 simtime=1535709330000
+DIAG: settled terminal state done=1 failed=0 channel=2 mask=111 reason=0
+PASS: RGB independent FPGA 3x1 FISTA, status DONE, mask=111
+PASS: R/G/B outputs 49152/49152 bit-exact through 384 real UART response frames
+PASS: RGB soft clear and reload without resetting the UART PHY
+ALL TESTS PASSED: Stage-8 RGB128 autonomous UART + REAL core 3x1 iteration

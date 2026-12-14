@@ -1,0 +1,82 @@
+{
+  "source": "Frozen Stage4C RTL + Stage7C PROJECT inputs + Stage7A independent TV Prox golden",
+  "basis": "Q5.11 lambda_q11=20, TV 64/5 truncation, dual Jacobi",
+  "cases": {
+    "cat": {
+      "f_range": [
+        0,
+        1542
+      ],
+      "f_sha256": "83c50684843f208236a3d9c67a6aee46702692a92e0a5f22b7f5c106565b9cc9",
+      "output_1": {
+        "min": 33,
+        "max": 1542,
+        "sum": 15715101,
+        "dual_abs_max": 2048,
+        "sha256": "a9aff974474fa4523d85702d97efecc93ff755329c71bf5173ce091d9490d3f9"
+      },
+      "output_35": {
+        "min": 44,
+        "max": 1529,
+        "sum": 15714625,
+        "dual_abs_max": 2048,
+        "sha256": "2096d9623d04003fb9b9008e987ebb4cf369b2bfbd840f514f2996a80e9b55db"
+      }
+    },
+    "rocket": {
+      "f_range": [
+        64,
+        2048
+      ],
+      "f_sha256": "7d406418dd131e67e28078bf78b93371c4424fefbb1644390f190e5f8e5cccc3",
+      "output_1": {
+        "min": 91,
+        "max": 2020,
+        "sum": 8014607,
+        "dual_abs_max": 2048,
+        "sha256": "32e9ae1c5e69fd7806038567c91b080f88dbee3fe97feb336d8415d17d45a4a3"
+      },
+      "output_35": {
+        "min": 111,
+        "max": 2017,
+        "sum": 8013706,
+        "dual_abs_max": 2048,
+        "sha256": "f2bc7ac6eb282a0c967aecc4c5b8877cc6fd7bc9a0ac127e69eec3939ade8786"
+      }
+    },
+    "rgb_r": {
+      "f_range": [
+        112,
+        2048
+      ],
+      "f_sha256": "b07357f8ad5d817fbdd324762a8268910a74b08fa8788441045aa4be047b433d",
+      "output_1": {
+        "min": 158,
+        "max": 2020,
+        "sum": 13221050,
+        "dual_abs_max": 2048,
+        "sha256": "27f16d6717aee0129715d385624b3bfafaaa1fc1234c2117d0c1f987db861f76"
+      },
+      "output_35": {
+        "min": 162,
+        "max": 2011,
+        "sum": 13218352,
+        "dual_abs_max": 2048,
+        "sha256": "0a79497e3e65ee6c3db3b6ebe5d507d4f606cebffdaf047b0fdaf2e02c563aee"
+      }
+    }
+  },
+  "files": {
+    "cat_expected_35.mem": "2096d9623d04003fb9b9008e987ebb4cf369b2bfbd840f514f2996a80e9b55db",
+    "rocket_f.mem": "7d406418dd131e67e28078bf78b93371c4424fefbb1644390f190e5f8e5cccc3",
+    "cat_f.mem": "83c50684843f208236a3d9c67a6aee46702692a92e0a5f22b7f5c106565b9cc9",
+    "rgb_r_f.mem": "b07357f8ad5d817fbdd324762a8268910a74b08fa8788441045aa4be047b433d",
+    "rocket_expected_1.mem": "32e9ae1c5e69fd7806038567c91b080f88dbee3fe97feb336d8415d17d45a4a3",
+    "rocket_expected_35.mem": "f2bc7ac6eb282a0c967aecc4c5b8877cc6fd7bc9a0ac127e69eec3939ade8786",
+    "rgb_r_expected_1.mem": "27f16d6717aee0129715d385624b3bfafaaa1fc1234c2117d0c1f987db861f76",
+    "rgb_r_expected_35.mem": "0a79497e3e65ee6c3db3b6ebe5d507d4f606cebffdaf047b0fdaf2e02c563aee",
+    "cat_expected_1.mem": "a9aff974474fa4523d85702d97efecc93ff755329c71bf5173ce091d9490d3f9"
+  },
+  "rtl_verified": false,
+  "implementation_verified": false
+}

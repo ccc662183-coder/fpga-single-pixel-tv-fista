@@ -11,6 +11,8 @@ DESTINATIONS = (
     ROOT / 'stage5d_single_pixel_gui/data/input_images',
     ROOT / 'stage6a_quality_opt_package/reference/stage0_reference_64/data',
     ROOT / 'stage6b_rgb_project/reference/stage0_reference_64/data',
+    ROOT / 'stage7a_128_reference/data/input',
+    ROOT / 'Stage7F_128x128_GUI/data/input_images',
 )
 EXAMPLES = {
     'cat64': (data.chelsea, '414e9383ba81a5ea5d02112dfdfc1625664979962da4bfb7575b18ec8f24a3d6'),
@@ -29,7 +31,8 @@ def main():
             raise ValueError(f'Pixel hash mismatch: {name}. Install requirements-examples.txt.')
         for directory in DESTINATIONS:
             directory.mkdir(parents=True, exist_ok=True)
-            output = directory / f'{name}.png'
+            stem = 'cat' if name == 'cat64' and directory.parents[1].name == 'Stage7F_128x128_GUI' else name
+            output = directory / f'{stem}.png'
             if output.exists():
                 with Image.open(output) as existing:
                     if existing.size != picture.size or sha256(existing.convert('L').tobytes()).hexdigest() != expected_hash:
@@ -37,6 +40,14 @@ def main():
             else:
                 picture.save(output)
         print(f'PASS: {name} matches archived grayscale pixels')
+
+    source = ROOT / 'stage6b_rgb_project/examples/synthetic_rgb64.png'
+    target = ROOT / 'stage7a_128_reference/data/input/synthetic_rgb64.png'
+    if target.exists():
+        if target.read_bytes() != source.read_bytes():
+            raise FileExistsError(f'Will not overwrite a different image: {target}')
+    else:
+        target.write_bytes(source.read_bytes())
 
 
 if __name__ == '__main__':
