@@ -1,0 +1,8 @@
+# Windows x64, CPython 3.13.16
+numpy==2.5.4
+Pillow==12.3.0
+scipy==1.18.1
+scikit-image==0.26.0
+PySide6==6.12.0
+opencv-python-headless==5.1.0.95
+onnxruntime==1.32.0

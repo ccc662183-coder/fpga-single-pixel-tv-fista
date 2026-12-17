@@ -1,0 +1,58 @@
+{
+  "name": "S8V6-presence-v1",
+  "profile": "RGB128 40x35 4096/16384 per channel",
+  "detector": "OpenCV Zoo YOLOX-S 2022nov",
+  "person_class": 0,
+  "model_sha": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+  "nms_iou": 0.5,
+  "score_floor": 0.01,
+  "preprocess": "stretch_small",
+  "content_wh": [
+    320,
+    320
+  ],
+  "threshold": 0.24,
+  "comparison": "score >= threshold",
+  "selection": "Dev clean RHC + COCO. Mean balanced accuracy of 2 groups x 4 arms. Each group/arm FPR <= 10%. Ties: lower mean FPR, higher threshold, order in candidate list.",
+  "tuning": {
+    "n": 182,
+    "modalities": [
+      "rgb",
+      "stretch",
+      "rgb_small",
+      "stretch_small",
+      "rgb_wide",
+      "rgb_native"
+    ],
+    "grid": "0.10 ... 0.60 by 0.01",
+    "winner_ba": 0.7112038352272727,
+    "worst_dev_fpr": 0.09090909090909091
+  },
+  "primary": "FBK LAB 96 prespecified time points x 4 synchronized views. Main condition veil70. Also report clean, all perturbations and sensor groups. Compare per-view TPR at same threshold, FPR, accuracy and paired outcomes. Do not pool repeated views or conditions as independent cases.",
+  "lab_event_metric": "Secondary: OR over the four synchronized views, separately by method. This is not a one-camera result.",
+  "secondary": [
+    "RHC test single/empty",
+    "COCO test medium/empty",
+    "Foggy Driving all",
+    "COCO supplemental tiny/large/held-out-empty"
+  ],
+  "manifests": {
+    "corpus": "13379daa31d1e8f2d5c50e02e9b0f84c4c4695cfd146408ef11555a92c110be1",
+    "lab": "6e27ac4b66fc0d7b79eaf8d3691365c7d45dbd155f7aef73940e7016b7a87541"
+  },
+  "development_table_sha": "c6d321a30ab514f8ecbc60640ba025cc0daaaee1d0473d3418f7752e0cd7369e",
+  "assets": {
+    "mask_16384_rowmajor.mem": "382186f5d9068e662f224b6b8bb82f09b61b75bdf6cd899637d8f32fe5c495b4",
+    "fista_beta_q15.hex": "57d4856c1041052bcd6dda7639567b939cdeeca6db1d91eb658925dd89c7d9f8",
+    "sweep.dll": "3deefe71fce8325b47c9fdb716abd1362f9d4a0b7cfb37c230dbdce29cbfc9ef"
+  },
+  "core_files": {
+    "engine.py": "1fd8cf327da32b2ce5c0cb3cf87dcc92f232327f5b40d34a0970d5ef30ecd3ed",
+    "sweep.cpp": "21cdf6cb5328924369540968d8a23e2a4052ecdd16ae8418295d918e43beea8d",
+    "detector.py": "6eabbc7b575946f41a5a6e5b77d9832ada04cdfcd2ce3e526a5802b6ee58d41e",
+    "scales.py": "d52b01911f723cf2ce071955644ef2c981d7916d3b141f45e2710d5fc1d236db",
+    "lab_samples.py": "108bd27deeee9d371778bd3c04caba83d9deec8a092dd80036a08d14403355be",
+    "samples.py": "d85a4d98b9c6365932c38965ce8cba9579c67580204906d1bcfae1fdde2f8645",
+    "calibrate.py": "6bc26b8d9fca039a40c9f771eeb91918aafea596199d5ae04883926adc44e898"
+  }
+}

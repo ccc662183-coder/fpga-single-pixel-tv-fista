@@ -6,6 +6,8 @@
 
 **当前优化版**　[Stage-8 S8V6 源码与复现](stages/stage8_rgb128_40x35/) · [RTL](stages/stage8_rgb128_40x35/rtl/) · [Vivado 工程](stages/stage8_rgb128_40x35/vivado/Stage8_RGB128_40x35.xpr) · [配套 GUI](stages/stage8_rgb128_40x35/host/stage8_gui.py)。在 128×128 RGB 和 40×35 迭代下，16 路空间并行实现每帧 **4,570,395 拍，32.646 ms @ 140 MHz**。这是核心时间，串口仍为 1 Mbps。
 
+**雨雾实验平台**　[运行与复现](stages/stage8_weather_lab/) · [示例照片与三种重建对照](stages/stage8_weather_lab/examples/) · [十组结果](stages/stage8_weather_lab/reports/十组结果.csv)。使用 S8V6 定点软件模型，对同一批 100 张 FBK 实验室照片模拟十档雨雾。另附 144 张 RHC 室内示例，独立于检测统计。
+
 **早期板级基线**　[Stage-8 v1.2](stages/stage8_rgb128_autonomous_v1_2_bram) 在 AX7020 上完成 128×128 彩色自主重建。合成样例的 49,152 个颜色分量全部匹配定点黄金值。[四模式 GUI](stages/four_mode_fpga_gui_v1_1/README.md) · [复现实验](docs/stage7-8.md) · [实板记录](results/stage8/rgb8_20261210_170343/board_report.json)
 
 ## 系统架构与算法

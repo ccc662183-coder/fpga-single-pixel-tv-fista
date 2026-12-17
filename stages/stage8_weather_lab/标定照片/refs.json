@@ -1,0 +1,602 @@
+[
+ {
+  "id": "ref_001_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570666.219341,
+  "original": "cam1/000001/001283.jpg",
+  "rgb_sha": "87746547bdf5ece8e5a14385dfaff5df44d42c4d308dcb3c366408ab183366cb",
+  "file_sha": "a97b66c3ac704f8f54a194cc3de70c63cd97585e003540e463a267eb81ce12c4"
+ },
+ {
+  "id": "ref_001_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570666.219341,
+  "original": "cam2/000001/001253.jpg",
+  "rgb_sha": "6bed993921e635917de314cf8d329f5db720e90a51594b009c347b6b2b285abc",
+  "file_sha": "9d73415009b78d18e3778db42c257cd6d684aaac1da57f3db0a198fd4856f851"
+ },
+ {
+  "id": "ref_001_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570666.219341,
+  "original": "cam3/000001/001223.jpg",
+  "rgb_sha": "33d500e3d859a7f2c535c95b402769120738fae480ef63d227ce699b1c7fa813",
+  "file_sha": "fd22b9361ff57754476fa19ec62cd78349cb9b0288f6a5d8323010c55c574497"
+ },
+ {
+  "id": "ref_001_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570666.219341,
+  "original": "cam4/000001/001192.jpg",
+  "rgb_sha": "bb112569b523d9c030324a6427702d860f1bef9be80258e7684b173e15704f55",
+  "file_sha": "ae2b0f3b127637493f351c9938f6325a15d84fb7e23a6c951a03623dce6e7edd"
+ },
+ {
+  "id": "ref_002_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570670.759088,
+  "original": "cam1/000001/001351.jpg",
+  "rgb_sha": "1ebcf2d0a15fd4a773c6451d106e970b4fca70cc7c6d6b05ca21f50675c72337",
+  "file_sha": "f40d848b6b39710c14854669030030c8b029c48db6995732a7ad9a3b1430ba19"
+ },
+ {
+  "id": "ref_002_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570670.759088,
+  "original": "cam2/000001/001321.jpg",
+  "rgb_sha": "ed2027312c0dc770ad3841fd2b6d821e1927b03db15e7c70c2a1ac3d0c81efa9",
+  "file_sha": "22a23cf9cf8cfef0318ce8f2706e78f2cb77af0ccccb673f58ad7480df645307"
+ },
+ {
+  "id": "ref_002_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570670.759088,
+  "original": "cam3/000001/001291.jpg",
+  "rgb_sha": "d0e6c88aef2d12fb9d6c16dcca6a4cdd1c3afea9269045281d426f5b2b1ce08f",
+  "file_sha": "c3afe22c83ec9a18a1ff82bcfcb1e89c2c9bf72813b1c50bd246797c03ab2a3c"
+ },
+ {
+  "id": "ref_002_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570670.759088,
+  "original": "cam4/000001/001260.jpg",
+  "rgb_sha": "736dd499007c45789320846b4b18f240cb7ce5ac40f283895b558d23abfcc946",
+  "file_sha": "008830faae43fc5af764d7f25eee0dfeb07d7d60def32db3ded032a9a904d039"
+ },
+ {
+  "id": "ref_003_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570676.71663,
+  "original": "cam1/000001/001440.jpg",
+  "rgb_sha": "258f97ae80966c8e0aa30745838ca6a01a0ff300d43c88dec99ce04b7e1ab82d",
+  "file_sha": "01d854fbeb42c62fc707156db44c3218a7f31df9007a29137d42819612d9f7a7"
+ },
+ {
+  "id": "ref_003_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570676.71663,
+  "original": "cam2/000001/001410.jpg",
+  "rgb_sha": "c7a59cafeb759010ba4e176e0e1a09241a074504b455642693db7aa6f332019e",
+  "file_sha": "089ae6b7be770f448c74ccf747a7515005466146c6bc71b5ded3f47a883abff4"
+ },
+ {
+  "id": "ref_003_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570676.71663,
+  "original": "cam3/000001/001380.jpg",
+  "rgb_sha": "1d768f33c61066ba91356350a880692ce847c18043c0035d9544a2efe59f8461",
+  "file_sha": "cdfe38daf58bbbc6dcd37cfe7bcf3d9bb8257ebe365352db8979bb2c0f2bc7ad"
+ },
+ {
+  "id": "ref_003_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570676.71663,
+  "original": "cam4/000001/001350.jpg",
+  "rgb_sha": "fbac3f804eb4b723885dde8d907bbe5a1c9e673ffc134e74285a066d0288d83f",
+  "file_sha": "3e5a967ee11a10db158005ccfee95c3631f6e5111660d71c1cfd3b66a280b454"
+ },
+ {
+  "id": "ref_004_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570761.566025,
+  "original": "cam1/000002/002711.jpg",
+  "rgb_sha": "73febc953cfd7d73f28c121964966da6b24cc3963c1db28ef278684393dd1840",
+  "file_sha": "581dbe4ffe4a6092964a4f423c07133172ebbcf790b3b9021c318dd6db995a3a"
+ },
+ {
+  "id": "ref_004_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570761.566025,
+  "original": "cam2/000002/002681.jpg",
+  "rgb_sha": "5588fc195e445c4ca56a5d88a1321ff4e70ade21f1943759e03a9eb6cabf876c",
+  "file_sha": "07b10f71b0b8fd782f336da88bb723dd20c3c9fe3d66a771d445e64655510b34"
+ },
+ {
+  "id": "ref_004_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570761.566025,
+  "original": "cam3/000002/002651.jpg",
+  "rgb_sha": "dc32f49d87569d68ec8ea72cb576c777cfb3c37874604370641ed8ad1a418267",
+  "file_sha": "d28543c4f4837111726ad74b8bb75e2ce32991062db1ffae6f794b08e48c03c5"
+ },
+ {
+  "id": "ref_004_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570761.566025,
+  "original": "cam4/000002/002621.jpg",
+  "rgb_sha": "7dc910be29a70d69a098b23c47e55de1011f784c40e373dcc758335a6466e921",
+  "file_sha": "02d9bb65f7f7a9cee2c4f9f05b56a7c925aff0e31987ea6ffa3856f1ba3eac9f"
+ },
+ {
+  "id": "ref_005_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570772.269385,
+  "original": "cam1/000002/002872.jpg",
+  "rgb_sha": "4251a22bcc39fc8ec35dcc84b93c889fac3484c339ca7e766d43dc9c23097ec5",
+  "file_sha": "92ecb5e9ce564fcb409f692a9fe2696d4355ca3795a2bd2a1328eaa05336211d"
+ },
+ {
+  "id": "ref_005_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570772.269385,
+  "original": "cam2/000002/002841.jpg",
+  "rgb_sha": "26f690a403155e5ef5eb7b1475a2a1f12f8406ba1e43e6bcd77aad5d6f0c0ad3",
+  "file_sha": "46369296376c081a15a9fd252bedb4a751c83718c3e076679926922485c9daa5"
+ },
+ {
+  "id": "ref_005_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570772.269385,
+  "original": "cam3/000002/002811.jpg",
+  "rgb_sha": "70df07f4ebd29d6d29a0cbe80c4586b4f0e84edbc44add95f4f632c7c92b1fe2",
+  "file_sha": "f1ef1e118920a02df551eefd65b86c274879d6e61dfa4634f27b16f621a52654"
+ },
+ {
+  "id": "ref_005_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570772.269385,
+  "original": "cam4/000002/002781.jpg",
+  "rgb_sha": "ea12b2074702ddf347b9755dcdd13d6b13742dd0aee15b1d1b8f471e554a341c",
+  "file_sha": "9ab8d5f1f1e734995f48f07be6551596545a278b48e3ee2f8837e1a7f041ff15"
+ },
+ {
+  "id": "ref_006_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570782.450033,
+  "original": "cam1/000003/003024.jpg",
+  "rgb_sha": "be8e201df2575dbe6792bfc4fc09e1e302e062a0285baf4a8f47fe88be4d37a1",
+  "file_sha": "52a373aa3d42efd4368f1298b7ca18f27a136a2f12f47128f5f42a10207c51ac"
+ },
+ {
+  "id": "ref_006_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570782.450033,
+  "original": "cam2/000002/002994.jpg",
+  "rgb_sha": "5bd68649aa8731200d485f04857bf5b27c6a44180f147a99e7a97987575ab2de",
+  "file_sha": "27977c0d64ccaa6014ae82a557e2541f53c320f96ff5310348fd03237473f6bf"
+ },
+ {
+  "id": "ref_006_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570782.450033,
+  "original": "cam3/000002/002964.jpg",
+  "rgb_sha": "259c840560c2011bc3ef04978e2e8cd02784a471bc1c78840ef338d23e8a2fd5",
+  "file_sha": "7234fd7c1358bdf476e144dc18386f17154a93c08a250efca8bdc4cdc79a890c"
+ },
+ {
+  "id": "ref_006_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221570782.450033,
+  "original": "cam4/000002/002933.jpg",
+  "rgb_sha": "aa8d691d51eab60174fcf70ffe1b13a190b457a9c9ace5490d58aab1c4e25d16",
+  "file_sha": "cf5f9118da2b5d4ee546bb7cc98ab465b82bf0792425df0315ecd9417af17cf7"
+ },
+ {
+  "id": "ref_007_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571019.517934,
+  "original": "cam1/000006/006575.jpg",
+  "rgb_sha": "8d3b54ef93ac6fba80f288c5df6631508b80e08f1c0c8c10a154deb13509e89f",
+  "file_sha": "b9bc67afa9b176f55ca825cbf10780544309e0c08008892e6eae6cf87215980f"
+ },
+ {
+  "id": "ref_007_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571019.517934,
+  "original": "cam2/000006/006545.jpg",
+  "rgb_sha": "9a353c958b3682e293f8b8e86a796b0a04ba48cdde7fa6fd3607e925a8697589",
+  "file_sha": "ec38f9e1aae0e3336076c6b87e21664ca8c978acd6b08fbae220e63c94c0424f"
+ },
+ {
+  "id": "ref_007_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571019.517934,
+  "original": "cam3/000006/006515.jpg",
+  "rgb_sha": "e3a68c4dffd3b445391f381f54d0c33cfb6c0b3529113c9e6929220d9313f505",
+  "file_sha": "60b35462d0607fe221fb6c994e584281ff0a7fae3e1ba43cc0ea1e0e3e7dc0f4"
+ },
+ {
+  "id": "ref_007_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571019.517934,
+  "original": "cam4/000006/006485.jpg",
+  "rgb_sha": "cb8f95f8b7f964ed9f4040a5030b8f8fa8a7d94f5a8b262c082a018a49fc62c3",
+  "file_sha": "d7be4530eaf5e2ced29dc9b8edb299cb9bc033be9aa2e5aff3fdf2198d6cb2c0"
+ },
+ {
+  "id": "ref_008_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571025.931928,
+  "original": "cam1/000006/006671.jpg",
+  "rgb_sha": "1d3fb7e6744fc4ff4dfce212fc0f0f42738a0c139ebad65aff91ecb384578ed9",
+  "file_sha": "02525fca03e9f5a389a642cc72c82f21f81ea306c5b5b33a55caf930a18c7da4"
+ },
+ {
+  "id": "ref_008_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571025.931928,
+  "original": "cam2/000006/006641.jpg",
+  "rgb_sha": "17dcae415f7b6d81d3de8a912f1c55bf1a7d0fb89a43768f6fedd7d1ac8a7032",
+  "file_sha": "6cea8cd61844e5ac5dc05cea8a4a2f1bbe8fa64705ebdec41bd8fcf8f513e42c"
+ },
+ {
+  "id": "ref_008_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571025.931928,
+  "original": "cam3/000006/006611.jpg",
+  "rgb_sha": "45d9ca41f4f310451bc24aeec9bf10e8e8971ec421d88a99cd82a8e3c85a7658",
+  "file_sha": "7651df60b48204b4c86b707f854ec51ff725ad722268d93251cb5a261c99573d"
+ },
+ {
+  "id": "ref_008_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571025.931928,
+  "original": "cam4/000006/006581.jpg",
+  "rgb_sha": "998f07a10112d96f210fc1e86c9af35791eb4b58873efe0fb393e1ed9f8e56e0",
+  "file_sha": "6c56415633a3e450f2f5d0c5738ceff2ac2a71510e891dc94df2ae361e51418b"
+ },
+ {
+  "id": "ref_009_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571033.408955,
+  "original": "cam1/000006/006783.jpg",
+  "rgb_sha": "0e19f489805dd044906800d9c7ac922bac9c29cac9e4467ec2141e8a12e3d1d7",
+  "file_sha": "1ad18117df066e10c3793c3e0fa1edb2d17bd4cc4ede9149749180f69efc07fc"
+ },
+ {
+  "id": "ref_009_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571033.408955,
+  "original": "cam2/000006/006753.jpg",
+  "rgb_sha": "cf348357cc0ecdd58cf93522251e08d2a0e999d53b2ac5838d99ff937c38054d",
+  "file_sha": "81178121a6b03c67ddc46d277a69b57b98ffd9b11ea9627c329bcef975e08f47"
+ },
+ {
+  "id": "ref_009_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571033.408955,
+  "original": "cam3/000006/006723.jpg",
+  "rgb_sha": "f10e72db507862a4779890150f96814d8750c6bf5b59bb4d87cc6bbd811b6f68",
+  "file_sha": "ea98d892659cfe8640ea89a3f778cae480bb085d556743f5c2ca99b2bf681845"
+ },
+ {
+  "id": "ref_009_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571033.408955,
+  "original": "cam4/000006/006693.jpg",
+  "rgb_sha": "295fcc827d39ad6bef197b33bf9e92f909d105a59b535e304ad2c46131c9f85e",
+  "file_sha": "57ec044e791e79e9b04fb3766211e8bb5d60a74d7ea68be280c3acf0306271eb"
+ },
+ {
+  "id": "ref_010_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571140.110458,
+  "original": "cam1/000008/008381.jpg",
+  "rgb_sha": "6ea7edffc7c0325fce08b59ef7ac6943699e8f28280f64401fabdc54aa850a65",
+  "file_sha": "1ceb9d869930e5568d4499e31fa7b890f0423ebca85d276b3caa8022d19b925a"
+ },
+ {
+  "id": "ref_010_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571140.110458,
+  "original": "cam2/000008/008351.jpg",
+  "rgb_sha": "d3458276217dc26015fbcacf16953438b1521aeba74f724decb3e5dc5b98b397",
+  "file_sha": "6cbfb1b7b4c5e123f3d6406b2987ab21caa9b558a9e564d7ebebd589dfbdaf03"
+ },
+ {
+  "id": "ref_010_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571140.110458,
+  "original": "cam3/000008/008321.jpg",
+  "rgb_sha": "2a06080373dd989d6e44112662354f3e86496edf0bc54483dfc084a32f3a21ca",
+  "file_sha": "6dc642f319c7ac3f760259148c9eab21e78a37aba1d7c9b9bae556f0ff2f2def"
+ },
+ {
+  "id": "ref_010_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571140.110458,
+  "original": "cam4/000008/008291.jpg",
+  "rgb_sha": "46cb9fc362ef14a406a8db01dc77634b1f23e0041e5dc35c04aa1832952aab3b",
+  "file_sha": "4b514080ff212398b0e0c4720588a9cc7e3be53808d9a21fdc9fde289cdab51b"
+ },
+ {
+  "id": "ref_011_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571145.384449,
+  "original": "cam1/000008/008460.jpg",
+  "rgb_sha": "c2c6fe7e4d6e600289abb8a428e2b0e19673a0bb81933abe971cf819d54d369f",
+  "file_sha": "dfb9a09a237265de36e445058c730b2de923e5e98c5ddb34a171895f3a84df91"
+ },
+ {
+  "id": "ref_011_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571145.384449,
+  "original": "cam2/000008/008430.jpg",
+  "rgb_sha": "0003bf45e1c69353fd88059b80fd83a90c332805b8124a79e85de79ed4389c4e",
+  "file_sha": "372dbb6e3528aa827e87aad585fd86184ef67fdb16eb38b509ab00267a84bcbb"
+ },
+ {
+  "id": "ref_011_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571145.384449,
+  "original": "cam3/000008/008400.jpg",
+  "rgb_sha": "43dd77d5eb4679ae493de913f979cf4e676e8420602deaa286cd121b3af3208a",
+  "file_sha": "282775901c665d8cc7fc23ba24b2607f02ca26004ddcafed68752f4476314a7e"
+ },
+ {
+  "id": "ref_011_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571145.384449,
+  "original": "cam4/000008/008370.jpg",
+  "rgb_sha": "72fd13a3a4c803cb93d135c620d8b041459846041166b28fdac0ff188cfa055d",
+  "file_sha": "1833e90b0a24c6dc2d26adae8bc746aa299beaaf78f7dbffbcf74f38dc717aba"
+ },
+ {
+  "id": "ref_012_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571151.303989,
+  "original": "cam1/000008/008549.jpg",
+  "rgb_sha": "ff8eb1a1d1d4737bdc884e298f2ac10e8da4b7ca29dde882f4ee8021b001f5a1",
+  "file_sha": "04fed9aecef61f4c88e694648b6c4d21be6dc24cc5161b38b84d698076cd3388"
+ },
+ {
+  "id": "ref_012_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571151.303989,
+  "original": "cam2/000008/008519.jpg",
+  "rgb_sha": "11cce286499741bc40c843cc61614fea1581a12a82a71965b0efd3e18d6a7a05",
+  "file_sha": "39ed2b27b3ffa8224cc9a92e7a4c09abe374baba3af9f6fdc26811ac4ec3f105"
+ },
+ {
+  "id": "ref_012_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571151.303989,
+  "original": "cam3/000008/008489.jpg",
+  "rgb_sha": "d648069099b30fa572416c601fcd5b7bd4b83d31f5860e86a044917e6c633f27",
+  "file_sha": "815d8991e11a3ebe8d25f4f4d193288a76485299a62b64a5044f7d7bb33bc94c"
+ },
+ {
+  "id": "ref_012_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571151.303989,
+  "original": "cam4/000008/008459.jpg",
+  "rgb_sha": "717f6563bf5de649a633603b8e1d89fab98ead3f0ccb261d19370fdaef850e16",
+  "file_sha": "6ee0896dbed032744afeffef406ade86b3dfa45d7b767bcffe2dc55693bfa791"
+ },
+ {
+  "id": "ref_013_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571330.690466,
+  "original": "cam1/000011/011236.jpg",
+  "rgb_sha": "234a09f1c061e2fc72d0a90131eea22a4d7bcf0e44d70f4a3d01fdd4ffdc9528",
+  "file_sha": "198f74179baa521945bac6bc3d95c96be1735d4d31de31ba491733522a6e27e0"
+ },
+ {
+  "id": "ref_013_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571330.690466,
+  "original": "cam2/000011/011206.jpg",
+  "rgb_sha": "7726165f0f34a8bbf94e0a423d6b9f0faa87ab93db5faffc4825ab4d39f76a4d",
+  "file_sha": "0c60bebdfa2c9322796b960ac8b4b85fb2cfa5d0444f986757e55496e65cb7ba"
+ },
+ {
+  "id": "ref_013_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571330.690466,
+  "original": "cam3/000011/011176.jpg",
+  "rgb_sha": "16129f2134b9deedc1081867ef50c42f07737cfb0badc1d3332a51ae0e638155",
+  "file_sha": "93960c719e42b7dfd2edd008df8bb0537fcfb0e00fae9097963b86373c7ee6fe"
+ },
+ {
+  "id": "ref_013_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571330.690466,
+  "original": "cam4/000011/011146.jpg",
+  "rgb_sha": "1d94bc275f12d5fa8cfe14291d6f9d452164b7ef19f9a6d87c73e1c37d44ab99",
+  "file_sha": "3369dfea9fe2d40aa0d0b86ed7a6beb5ea5ac459e65097e7ef0a88a2ddc10955"
+ },
+ {
+  "id": "ref_014_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571333.627963,
+  "original": "cam1/000011/011280.jpg",
+  "rgb_sha": "8f532597d7f05222f34c403666b3048a50866e3070e3173fcc9bf1416981f315",
+  "file_sha": "4708f4ccf0a52e099af86a3005a7bfeff77d8e83b25628d444ecca938c3b7aeb"
+ },
+ {
+  "id": "ref_014_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571333.627963,
+  "original": "cam2/000011/011250.jpg",
+  "rgb_sha": "709da901b9c8efed45ec3a22470bb2c2eff521808202a5755bb8c99d1f87534d",
+  "file_sha": "3a8421a4af50faf313dbb260d819f7aee1a928aa97223dae68209accc0e60dc3"
+ },
+ {
+  "id": "ref_014_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571333.627963,
+  "original": "cam3/000011/011220.jpg",
+  "rgb_sha": "c7b90ae25a77254a8fee93278f4ecc567e86f58127f3d0bf30071ea356a95e5c",
+  "file_sha": "b3ac4ca355309eca98bf1d326b490d78e4381875867677bf418c618c6e26f55c"
+ },
+ {
+  "id": "ref_014_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571333.627963,
+  "original": "cam4/000011/011190.jpg",
+  "rgb_sha": "64b69697310b36eba1b56f76666038bc069f750ada61694abe7f21622e5a02f5",
+  "file_sha": "74574cfbcc86c62b8b47252cba5ab77a4208b99ec3bd75b47a9806d42e7a1469"
+ },
+ {
+  "id": "ref_015_C1",
+  "camera": 1,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571334.562587,
+  "original": "cam1/000011/011294.jpg",
+  "rgb_sha": "c464ff78b5a728bb109a75e968dd9cb6b73226f34c39d005be31bcf82691001d",
+  "file_sha": "a7c18807e6886c3bdb124816154b17d6d8f142481d7b46ba89ecec7880116676"
+ },
+ {
+  "id": "ref_015_C2",
+  "camera": 2,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571334.562587,
+  "original": "cam2/000011/011264.jpg",
+  "rgb_sha": "4af4eff9f262df85cfd56b10ae518b815fd650a2aa5265f00a2ac47efcc2e61a",
+  "file_sha": "95a79e1873fee8934e7c88dee0d138f95d32221541eece9802ac8bfed2150c32"
+ },
+ {
+  "id": "ref_015_C3",
+  "camera": 3,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571334.562587,
+  "original": "cam3/000011/011234.jpg",
+  "rgb_sha": "b3cf8bc7d660fb28a99df96698c4031edecf40a4e4bdd6834f978d10c22fd2d1",
+  "file_sha": "d7be9f76e2bdc1b964697fb5e082189d66596de3c9adc3a146ef57abf8c3e9fd"
+ },
+ {
+  "id": "ref_015_C4",
+  "camera": 4,
+  "count": 0,
+  "truth": 0,
+  "time_s": 1221571334.562587,
+  "original": "cam4/000011/011204.jpg",
+  "rgb_sha": "a71f59c2a82237c075f2af7f6f9737adffbc85cda75e4d689285d86a639924ad",
+  "file_sha": "39b47cc991d3a2fb69acd6d50e7fe9d98a913bb4f67173331123cf9661b2be17"
+ }
+]

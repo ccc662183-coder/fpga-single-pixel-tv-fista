@@ -1,0 +1,67 @@
+{
+ "threshold": 0.02,
+ "calibration_input_sha": "607b95da8496a5b99ab2e45c3f99407f2912d11b480652b4c8f5f5e2132712a6",
+ "baseline": 0.24,
+ "levels": {
+  "W01": {
+   "level": 1,
+   "t": 97,
+   "streaks": 5,
+   "opacity": 0.066
+  },
+  "W02": {
+   "level": 2,
+   "t": 94,
+   "streaks": 9,
+   "opacity": 0.072
+  },
+  "W03": {
+   "level": 3,
+   "t": 88,
+   "streaks": 18,
+   "opacity": 0.084
+  },
+  "W04": {
+   "level": 4,
+   "t": 82,
+   "streaks": 27,
+   "opacity": 0.096
+  },
+  "W05": {
+   "level": 5,
+   "t": 76,
+   "streaks": 36,
+   "opacity": 0.108
+  },
+  "W06": {
+   "level": 6,
+   "t": 70,
+   "streaks": 45,
+   "opacity": 0.12
+  },
+  "W07": {
+   "level": 7,
+   "t": 64,
+   "streaks": 54,
+   "opacity": 0.132
+  },
+  "W08": {
+   "level": 8,
+   "t": 58,
+   "streaks": 63,
+   "opacity": 0.144
+  },
+  "W09": {
+   "level": 9,
+   "t": 52,
+   "streaks": 72,
+   "opacity": 0.156
+  },
+  "W10": {
+   "level": 10,
+   "t": 46,
+   "streaks": 81,
+   "opacity": 0.168
+  }
+ }
+}
