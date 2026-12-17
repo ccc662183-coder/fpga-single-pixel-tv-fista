@@ -1,0 +1,3 @@
+# Excerpt from reports/verification/ide/run.log | local paths omitted | original digest in reports/original_reports.sha256
+PASS copied ROMs and vectors
+PASS relocated XPR, compiler scripts, elapsed 560 us through TV update 35 of first step. Not a full frame test.

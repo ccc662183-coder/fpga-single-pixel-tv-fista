@@ -1,0 +1,22 @@
+# Excerpt from reports/parent/selected_rtl.log | local paths omitted | original digest in reports/original_reports.sha256
+PASS vl negative startup/order/range/duplicate/abort
+PASS vl inputs/synthetic quality 1006875 49152 6.40536 s_simulator
+PASS vl inputs/astronaut quality 1006875 49152 6.36016 s_simulator
+PASS vl inputs/coffee quality 1006875 49152 6.34372 s_simulator
+PASS vl inputs/rocket quality 1006875 49152 6.17699 s_simulator
+PASS vl inputs/ihc quality 1006875 49152 6.43019 s_simulator
+PASS vl inputs/ramp quality 1006875 49152 5.80005 s_simulator
+PASS vl inputs/shapes quality 1006875 49152 6.12732 s_simulator
+PASS vl inputs/chelsea quality 1006875 49152 6.4732 s_simulator
+PASS vl inputs/motorcycle_left quality 1006875 49152 6.49377 s_simulator
+PASS vl inputs/hubble_deep_field quality 1006875 49152 6.47317 s_simulator
+PASS vl inputs/retina quality 1006875 49152 6.1252 s_simulator
+PASS vl inputs/waves quality 1006875 49152 6.61813 s_simulator
+PASS vl inputs/tiles quality 1006875 49152 6.18953 s_simulator
+PASS vl inputs/zero quality 1006875 49152 5.45064 s_simulator
+PASS vl inputs/white quality 1006875 49152 5.60107 s_simulator
+PASS vl inputs/extremes quality 1006875 49152 5.70395 s_simulator
+PASS vl inputs/impulses quality 1006875 49152 5.55901 s_simulator
+PASS vl inputs/uniform_rng quality 1006875 49152 6.35463 s_simulator
+PASS vl inputs/bright_text quality 1006875 49152 5.89691 s_simulator
+PASS vl batch frames=19 components=933888 guards=0 result=OK

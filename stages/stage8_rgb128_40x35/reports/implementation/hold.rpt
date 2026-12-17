@@ -1,0 +1,151 @@
+# Excerpt from reports/implementation/hold.rpt | host information omitted | original digest in reports/original_reports.sha256
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 15 11:07:17 2026
+| Command      : report_timing -delay_type min -max_paths 5 -file hold.rpt
+| Design       : rgb128_top
+| Device       : 7z020-clg400
+| Speed File   : -2  PRODUCTION 1.11 2014-09-11
+------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.024ns  (arrival time - required time)
+  Source:                 link/core/dc/hadamard/stage[5].delayed_stage.butterfly/x0_reg[395]/C
+                            (rising edge-triggered cell FDRE clocked by raw_core  {rise@0.000ns fall@3.571ns period=7.143ns})
+  Destination:            link/core/dc/hadamard/stage[5].delayed_stage.butterfly/lane[13].plus_reg[5]/D
+                            (rising edge-triggered cell FDRE clocked by raw_core  {rise@0.000ns fall@3.571ns period=7.143ns})
+  Path Group:             raw_core
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (raw_core rise@0.000ns - raw_core rise@0.000ns)
+  Data Path Delay:        0.475ns  (logic 0.251ns (52.852%)  route 0.224ns (47.148%))
+  Logic Levels:           2  (CARRY4=1 LUT2=1)
+  Clock Path Skew:        0.346ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    -0.757ns
+    Source Clock Delay      (SCD):    -0.599ns
+    Clock Pessimism Removal (CPR):    -0.504ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock raw_core rise edge)
+                                                      0.000     0.000 r
+    U18                                               0.000     0.000 r  clk_50m (IN)
+                         net (fo=0)                   0.000     0.000    clk_50m
+    U18                  IBUF (Prop_ibuf_I_O)         0.266     0.266 r  clk_50m_IBUF_inst/O
+                         net (fo=1, routed)           0.440     0.706    clk_50m_IBUF
+    MMCME2_ADV_X1Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                     -2.444    -1.737 r  mmcm/CLKOUT1
+                         net (fo=1, routed)           0.529    -1.208    raw_core
+    BUFGCTRL_X0Y16       BUFGCTRL (Prop_bufgctrl_I0_O)
+                                                      0.026    -1.182 r  gate.bcore/O
+                         net (fo=65150, routed)       0.584    -0.599    link/core/dc/hadamard/stage[5].delayed_stage.butterfly/core_clk
+    SLICE_X81Y98         FDRE                                         r  link/core/dc/hadamard/stage[5].delayed_stage.butterfly/x0_reg[395]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X81Y98         FDRE (Prop_fdre_C_Q)         0.141    -0.458 r  link/core/dc/hadamard/stage[5].delayed_stage.butterfly/x0_reg[395]/Q
+                         net (fo=2, routed)           0.224    -0.234    link/core/dc/hadamard/stage[5].delayed_stage.butterfly/lane[13].b[5]
+    SLICE_X65Y101        LUT2 (Prop_lut2_I1_O)        0.045    -0.189 r  link/core/dc/hadamard/stage[5].delayed_stage.butterfly/i__carry__0_i_3__12/O
+                         net (fo=1, routed)           0.000    -0.189    link/core/dc/hadamard/stage[5].delayed_stage.butterfly/i__carry__0_i_3__12_n_0
+    SLICE_X65Y101        CARRY4 (Prop_carry4_S[1]_O[1])
+                                                      0.065    -0.124 r  link/core/dc/hadamard/stage[5].delayed_stage.butterfly/p_0_out_inferred__13/i__carry__0/O[1]
+                         net (fo=1, routed)           0.000    -0.124    link/core/dc/hadamard/stage[5].delayed_stage.butterfly/p_0_out_inferred__13/i__carry__0_n_6
+    SLICE_X65Y101        FDRE                                         r  link/core/dc/hadamard/stage[5].delayed_stage.butterfly/lane[13].plus_reg[5]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock raw_core rise edge)
+                                                      0.000     0.000 r
+    U18                                               0.000     0.000 r  clk_50m (IN)
+                         net (fo=0)                   0.000     0.000    clk_50m
+    U18                  IBUF (Prop_ibuf_I_O)         0.454     0.454 r  clk_50m_IBUF_inst/O
+                         net (fo=1, routed)           0.480     0.934    clk_50m_IBUF
+    MMCME2_ADV_X1Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                     -3.231    -2.297 r  mmcm/CLKOUT1
+                         net (fo=1, routed)           0.576    -1.721    raw_core
+    BUFGCTRL_X0Y16       BUFGCTRL (Prop_bufgctrl_I0_O)
+                                                      0.029    -1.692 r  gate.bcore/O
+                         net (fo=65150, routed)       0.935    -0.757    link/core/dc/hadamard/stage[5].delayed_stage.butterfly/core_clk
+    SLICE_X65Y101        FDRE                                         r  link/core/dc/hadamard/stage[5].delayed_stage.butterfly/lane[13].plus_reg[5]/C
+                         clock pessimism              0.504    -0.252
+    SLICE_X65Y101        FDRE (Hold_fdre_C_D)         0.105    -0.147    link/core/dc/hadamard/stage[5].delayed_stage.butterfly/lane[13].plus_reg[5]
+  -------------------------------------------------------------------
+                         required time                          0.147
+                         arrival time                          -0.124
+  -------------------------------------------------------------------
+                         slack                                  0.024
+
+Slack (MET) :             0.026ns  (arrival time - required time)
+  Source:                 link/core/dc/hadamard/stage[5].delayed_stage.butterfly/x0_reg[399]/C
+                            (rising edge-triggered cell FDRE clocked by raw_core  {rise@0.000ns fall@3.571ns period=7.143ns})
+  Destination:            link/core/dc/hadamard/stage[5].delayed_stage.butterfly/lane[13].plus_reg[9]/D
+                            (rising edge-triggered cell FDRE clocked by raw_core  {rise@0.000ns fall@3.571ns period=7.143ns})
+  Path Group:             raw_core
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (raw_core rise@0.000ns - raw_core rise@0.000ns)
+  Data Path Delay:        0.477ns  (logic 0.251ns (52.580%)  route 0.226ns (47.420%))
+  Logic Levels:           2  (CARRY4=1 LUT2=1)
+  Clock Path Skew:        0.346ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    -0.757ns
+    Source Clock Delay      (SCD):    -0.599ns
+    Clock Pessimism Removal (CPR):    -0.504ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock raw_core rise edge)
+                                                      0.000     0.000 r
+    U18                                               0.000     0.000 r  clk_50m (IN)
+                         net (fo=0)                   0.000     0.000    clk_50m
+    U18                  IBUF (Prop_ibuf_I_O)         0.266     0.266 r  clk_50m_IBUF_inst/O
+                         net (fo=1, routed)           0.440     0.706    clk_50m_IBUF
+    MMCME2_ADV_X1Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                     -2.444    -1.737 r  mmcm/CLKOUT1
+                         net (fo=1, routed)           0.529    -1.208    raw_core
+    BUFGCTRL_X0Y16       BUFGCTRL (Prop_bufgctrl_I0_O)
+                                                      0.026    -1.182 r  gate.bcore/O
+                         net (fo=65150, routed)       0.584    -0.599    link/core/dc/hadamard/stage[5].delayed_stage.butterfly/core_clk
+    SLICE_X81Y98         FDRE                                         r  link/core/dc/hadamard/stage[5].delayed_stage.butterfly/x0_reg[399]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X81Y98         FDRE (Prop_fdre_C_Q)         0.141    -0.458 r  link/core/dc/hadamard/stage[5].delayed_stage.butterfly/x0_reg[399]/Q
+                         net (fo=2, routed)           0.226    -0.231    link/core/dc/hadamard/stage[5].delayed_stage.butterfly/lane[13].b[9]
+    SLICE_X65Y102        LUT2 (Prop_lut2_I1_O)        0.045    -0.186 r  link/core/dc/hadamard/stage[5].delayed_stage.butterfly/i__carry__1_i_3__12/O
+                         net (fo=1, routed)           0.000    -0.186    link/core/dc/hadamard/stage[5].delayed_stage.butterfly/i__carry__1_i_3__12_n_0
+    SLICE_X65Y102        CARRY4 (Prop_carry4_S[1]_O[1])
+                                                      0.065    -0.121 r  link/core/dc/hadamard/stage[5].delayed_stage.butterfly/p_0_out_inferred__13/i__carry__1/O[1]
+                         net (fo=1, routed)           0.000    -0.121    link/core/dc/hadamard/stage[5].delayed_stage.butterfly/p_0_out_inferred__13/i__carry__1_n_6
+    SLICE_X65Y102        FDRE                                         r  link/core/dc/hadamard/stage[5].delayed_stage.butterfly/lane[13].plus_reg[9]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock raw_core rise edge)
+                                                      0.000     0.000 r
+    U18                                               0.000     0.000 r  clk_50m (IN)
+                         net (fo=0)                   0.000     0.000    clk_50m
+    U18                  IBUF (Prop_ibuf_I_O)         0.454     0.454 r  clk_50m_IBUF_inst/O
+                         net (fo=1, routed)           0.480     0.934    clk_50m_IBUF
+    MMCME2_ADV_X1Y1      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT1)
+                                                     -3.231    -2.297 r  mmcm/CLKOUT1
+                         net (fo=1, routed)           0.576    -1.721    raw_core
+    BUFGCTRL_X0Y16       BUFGCTRL (Prop_bufgctrl_I0_O)
+                                                      0.029    -1.692 r  gate.bcore/O
+                         net (fo=65150, routed)       0.935    -0.757    link/core/dc/hadamard/stage[5].delayed_stage.butterfly/core_clk
+    SLICE_X65Y102        FDRE                                         r  link/core/dc/hadamard/stage[5].delayed_stage.butterfly/lane[13].plus_reg[9]/C
+                         clock pessimism              0.504    -0.252
+    SLICE_X65Y102        FDRE (Hold_fdre_C_D)         0.105    -0.147    link/core/dc/hadamard/stage[5].delayed_stage.butterfly/lane[13].plus_reg[9]
+  -------------------------------------------------------------------
+                         required time                          0.147
+                         arrival time                          -0.121
+  -------------------------------------------------------------------
+                         slack                                  0.026
+
+Slack (MET) :             0.029ns  (arrival time - required time)
+  Source:                 link/core/dc/lane[0].z2_reg[6]/C
+                            (rising edge-triggered cell FDRE clocked by raw_core  {rise@0.000ns fall@3.571ns period=7.143ns})
+  Destination:            link/core/dc/lane[0].prior_reg[6]/D
+                            (rising edge-triggered cell FDRE clocked by raw_core  {rise@0.000ns fall@3.571ns period=7.143ns})
+  Path Group:             raw_core
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (raw_core rise@0.000ns - raw_core rise@0.000ns)
+  Data Path Delay:        0.344ns  (logic 0.164ns (47.733%)  route 0.180ns (52.267%))
+  Logic Levels:           0
+  Clock Path Skew:        0.262ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    -0.867ns
+    Source Clock Delay      (SCD):    -0.620ns
+    Clock Pessimism Removal (CPR):    -0.509ns

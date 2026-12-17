@@ -1,0 +1,10 @@
+{
+  "source": "robust_ranking.csv",
+  "criterion": "Maximize the development score in refine.py for certified box=2 Q11 designs within three scan-cost budgets (400,550,unbounded). Ties broken by table order. Frozen before evaluation on TEST.",
+  "profiles": {
+    "exact":    {"code": 0, "row": 0,    "outer": 40, "inner": 35, "lam": 20, "end": 20, "cut": 40, "warm": 0, "box": 0, "debias": 0},
+    "fast":     {"code": 1, "row": 280,  "outer": 18, "inner": 3,  "lam": 32, "end": 5,  "cut": 9,  "warm": 1, "box": 2, "debias": 1},
+    "balanced": {"code": 2, "row": 925,  "outer": 24, "inner": 3,  "lam": 24, "end": 5,  "cut": 12, "warm": 1, "box": 2, "debias": 1},
+    "quality":  {"code": 3, "row": 1873, "outer": 40, "inner": 6,  "lam": 8,  "end": 5,  "cut": 10, "warm": 0, "box": 2, "debias": 1}
+  }
+}

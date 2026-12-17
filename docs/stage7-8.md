@@ -1,5 +1,7 @@
 # 128×128 重建与四模式上位机
 
+本页说明 Stage-7 与 Stage-8 v1.2 的 50 MHz 设计。140 MHz 优化版请查看 [S8V6 40×35](../stages/stage8_rgb128_40x35/)，使用其独立上位机和黄金文件。
+
 [回到首页](../README.md) · [Stage-7 板测](../results/stage7/board) · [Stage-8 板测](../results/stage8/rgb8_20261210_170343) · [四模式固件表](../stages/four_mode_fpga_gui_v1_1/README.md)
 
 ## 先复核实板结果

@@ -1,0 +1,8 @@
+# Excerpt from reports/verification/xsim_smoke.log | local paths omitted | original digest in reports/original_reports.sha256
+INFO: [VRFC 10-311] analyzing module rgb128_top
+Vivado Simulator 2019.2
+Vivado Simulator 2019.2
+WIRE preflight legacy/caps/reset/CRC/echo/control PASS
+WIRE preflight at           1 Mbps OK
+PASS UART smoke 140 MHz 1 Mbps commands=25 gate/CRC/negative/legacy
+exit 0

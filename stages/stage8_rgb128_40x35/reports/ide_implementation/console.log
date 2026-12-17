@@ -1,0 +1,34 @@
+# Excerpt from reports/ide_implementation/console.log | local paths omitted | original digest in reports/original_reports.sha256
+PROJECT_INPUTS 36 xc7z020clg400-2 rgb128_top tb_engine
+GENERICS LG=4 MHZ=140 BAUD=1000000 GATE=1
+PHYSOPT 1 Default
+INFO: [Synth 8-3876] $readmem data file 'fista_beta_q15.hex' is read successfully
+INFO: [Synth 8-3876] $readmem data file 'lane_16.hex' is read successfully
+INFO: [Synth 8-3876] $readmem data file 'mask_16.hex' is read successfully
+INFO: [Synth 8-3876] $readmem data file 'inv2048.hex' is read successfully
+WARNING: [Synth 8-3936] Found unconnected internal register 'shifted7_reg' and it is trimmed from '19' to '13' bits.
+WARNING: [Synth 8-6014] Unused sequential element sqrt_bit[17].bits_q_reg was removed.
+WARNING: [Synth 8-6014] Unused sequential element sqrt_bit[17].rem_q_reg was removed.
+WARNING: [Synth 8-3331] design s8_input has unconnected port wa[13]
+WARNING: [Synth 8-3331] design s8_input has unconnected port wa[12]
+WARNING: [Synth 8-3331] design s8_rice has unconnected port pixel[15]
+WARNING: [Synth 8-3331] design s8_rice has unconnected port pixel[14]
+WARNING: [Synth 8-3331] design s8_rice has unconnected port pixel[13]
+WARNING: [Synth 8-3331] design s8_rice has unconnected port pixel[12]
+WARNING: [Netlist 29-345] The value of SIM_DEVICE on instance 'gate.bcore' of type 'BUFGCTRL' is 'ULTRASCALE'; it is being changed to match the current FPGA architecture, '7SERIES'. For functional simulation to match hardware behavior, the value of SIM_DEVICE should be changed in the source netlist.
+WARNING: [Synth 8-3331] design s8_input has unconnected port wa[13]
+WARNING: [Synth 8-3331] design s8_input has unconnected port wa[12]
+WARNING: [Synth 8-3331] design s8_rice has unconnected port pixel[15]
+WARNING: [Synth 8-3331] design s8_rice has unconnected port pixel[14]
+WARNING: [Synth 8-3331] design s8_rice has unconnected port pixel[13]
+WARNING: [Synth 8-3331] design s8_rice has unconnected port pixel[12]
+WARNING: [Netlist 29-345] The value of SIM_DEVICE on instance 'gate.bcore' of type 'BUFGCTRL' is 'ULTRASCALE'; it is being changed to match the current FPGA architecture, '7SERIES'. For functional simulation to match hardware behavior, the value of SIM_DEVICE should be changed in the source netlist.
+SYNTH_RUN synth_design Complete!
+ROM_LOADED fista_beta_q15.hex
+ROM_LOADED lane_16.hex
+ROM_LOADED mask_16.hex
+ROM_LOADED inv2048.hex
+WARNING: [Power 33-332] Found switching activity that implies high-fanout reset nets being asserted for excessive periods of time which may result in inaccurate power analysis.
+IMPL_RUN route_design Complete!
+IDE_RESULT wns=0.373 whs=0.024 drc_errors=0 unrouted=0
+PASS IDE project through route_design, no programming or bitstream generation

@@ -1,0 +1,12 @@
+# Excerpt from reports/postroute_functional/run.log | local paths omitted | original digest in reports/original_reports.sha256
+DCP 3968b1880ba63d5975164bcef78b905196c4856f125724e4f5477787d3518f6c functional netlist 70d03a7a88e96b7432f7003b984334208dfbfbf2f4b56913186f029810a11328 32675004 bytes
+BEGIN post-route I/O 50 MHz input, 1 Mbps 8N1
+REPLY op=5d sequence=fffe length=40 crc=e99e verified
+ID S8V6 mode=3 lanes=16 flags=1 Hz=140000000 baud=1000000 counters=0
+REPLY op=7f sequence=ffff length=2 crc=c3a3 verified
+REPLY op=7f sequence=0000 length=2 crc=88de verified
+REPLY op=5f sequence=0001 length=1 crc=513a verified
+REPLY op=5d sequence=0002 length=40 crc=bbd2 verified
+ID S8V6 mode=3 lanes=16 flags=1 Hz=140000000 baud=1000000 counters=0
+PASS routed functional top, S8V6 twice, early START, fixed mode, 5 CRC replies, 1 Mbps, no SDF
+PASS archived checkpoint remained unchanged

@@ -1,0 +1,14 @@
+# Excerpt from reports/implementation/audit/cdc.rpt | host information omitted | original digest in reports/original_reports.sha256
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Tue Dec 15 11:11:31 2026
+| Command      : report_cdc -details -file cdc.rpt
+| Design       : rgb128_top
+| Device       : 7z020-clg400
+| Speed File   : -2  PRODUCTION 1.11 2014-09-11
+------------------------------------------------------------------------------------
+
+CDC Report
+
+All paths are Safely Timed.

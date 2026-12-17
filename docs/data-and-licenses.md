@@ -16,3 +16,7 @@
 Stage-6B 新公开的彩色图像均来自 [项目内程序生成的合成样例](../stages/stage6b_rgb_project/scripts/create_synthetic_rgb_demo.py)。人物照片、用户自选图片、可还原这些图像的黄金/读回向量和绝对路径不随库分发，仅保留脱敏板测统计。历史灰度 `moon` 夹具的再分发状态仍待核实；本次没有改写已发布历史。
 
 Stage-7/8 沿用相同来源。已逐像素核对四模式测试中的两个灰度输入，均来自 `chelsea` 的 64×64 灰度图，128 模式由软件缩放。RGB 测试图为上述程序合成场景的 128×128 缩放版。保留 cat、rocket、合成场景的回归向量和选定 FPGA 输出。Stage-7A 和 Stage-7F GUI 的四张灰度预设由 `scripts/prepare_test_images.py` 本地恢复，新阶段只收录 moon 的标量指标。两次自选图 GUI 记录仅保留脱敏统计，图像、向量、个人文件名、图像哈希和本地路径未加入。
+
+## Stage-8 S8V6 源码版
+
+[内置测试图](../stages/stage8_rgb128_40x35/data/rgb128_reference/input_128_rgb.png) 与早期 v1.2 的仓库合成输入逐字节一致。保留 synthetic、waves、tiles、shapes 四种项目图案的 RTL 结果。第三方回归原图、DIV2K 压缩包及相应重建图均未分发，外部数据使用范围和来源见 [实验说明](../stages/stage8_rgb128_40x35/docs/画质与验证范围.md)。两组自选图串口记录只保留脱敏标量统计。

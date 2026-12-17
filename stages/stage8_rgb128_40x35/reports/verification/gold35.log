@@ -1,0 +1,3 @@
+# Excerpt from reports/verification/gold35.log | local paths omitted | original digest in reports/original_reports.sha256
+PASS independent C++ vs NumPy: 49152 components, peak candidate 57496
+PASS synthetic {'psnr_db': 39.892494036066736, 'ssim': 0.984236151694699} input 39be56f8131a498f4ea65e6ac6dbaefeebf822963f1538865c33bcf9222dd834 output f1270447ce5938ffc0711a003e7d775efacc4eeda06c27d782e64ae5f96f122f steps 120

@@ -1,0 +1,2 @@
+# Excerpt from reports/parent/recheck100/audit.log | local paths omitted | original digest in reports/original_reports.sha256
+PASS 100 paired Verilator readbacks, each result matched its own fixed-point model 4915200/4915200.

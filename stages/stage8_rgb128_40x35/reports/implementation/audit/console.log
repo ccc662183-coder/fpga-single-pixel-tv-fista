@@ -1,0 +1,17 @@
+# Excerpt from reports/implementation/audit/console.log | local paths omitted | original digest in reports/original_reports.sha256
+NETLIST target=xc7z020clg400-2 top=checkpoint_routed
+NETLIST mmcm=mmcm bufgctrl=gate.bcore
+NETLIST Synchronizer count 7 cells=release_pipe_reg[0] release_pipe_reg[1] release_pipe_reg[2] release_pipe_reg[3] release_pipe_reg[4] link/rx/rx_meta_reg link/rx/rx_sync_reg
+PORT clk_50m U18 LVCMOS33
+PORT rst_n N15 LVCMOS33
+PORT uart_rx_i W19 LVCMOS33
+PORT uart_tx_o W18 LVCMOS33
+PAIR from=raw_core to=raw_core type=max slack=0.373
+PAIR from=raw_core to=raw_core type=min slack=0.024
+PAIR from=raw_core to=raw_link type=max slack=0.629
+PAIR from=raw_core to=raw_link type=min slack=0.101
+PAIR from=raw_link to=raw_core type=max slack=0.693
+PAIR from=raw_link to=raw_core type=min slack=0.195
+PAIR from=raw_link to=raw_link type=max slack=0.896
+PAIR from=raw_link to=raw_link type=min slack=0.060
+PASS postroute target, pins, synchronizer attributes and clocks

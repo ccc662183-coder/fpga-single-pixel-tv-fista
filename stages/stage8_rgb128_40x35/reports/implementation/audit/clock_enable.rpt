@@ -1,0 +1,36 @@
+# Excerpt from reports/implementation/audit/clock_enable.rpt | host information omitted | original digest in reports/original_reports.sha256
+Property                 Type    Read-only  Value
+BEL                      string  false      BUFGCTRL.BUFGCTRL
+BOX_TYPE                 string  false      PRIMITIVE
+CE_TYPE_CE0              string  false      SYNC
+CE_TYPE_CE1              string  false      SYNC
+CLASS                    string  true       cell
+INIT_OUT                 int     false      0
+IS_BEL_FIXED             bool    false      0
+IS_BLACKBOX              bool    true       0
+IS_DEBUGGABLE            bool    true       1
+IS_LOC_FIXED             bool    false      0
+IS_MATCHED               bool    true       1
+IS_ORIG_CELL             bool    true       1
+IS_PRIMITIVE             bool    true       1
+IS_REUSED                bool    true       0
+IS_SEQUENTIAL            bool    true       1
+LINE_NUMBER              int     true       41
+LOC                      site    false      BUFGCTRL_X0Y16
+NAME                     string  true       gate.bcore
+OPT_MODIFIED             string  true       BUFG_OPT
+PRESELECT_I0             bool    false      1
+PRESELECT_I1             bool    false      0
+PRIMITIVE_COUNT          int     true       1
+PRIMITIVE_GROUP          enum    true       CLK
+PRIMITIVE_LEVEL          enum    true       LEAF
+PRIMITIVE_SUBGROUP       enum    true       gclk
+PRIMITIVE_TYPE           enum    true       CLK.gclk.BUFGCTRL
+REF_NAME                 string  true       BUFGCTRL
+REUSE_STATUS             enum    true
+SIM_DEVICE               string  false      7SERIES
+SLR_INDEX                int     true       0
+STARTUP_SYNC             string  false      FALSE
+STATUS                   enum    true       PLACED
+XILINX_LEGACY_PRIM       string  false      BUFGCE
+XILINX_TRANSFORM_PINMAP  string  false      CE:CE0 I:I0

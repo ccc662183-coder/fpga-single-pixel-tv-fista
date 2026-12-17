@@ -1,0 +1,6 @@
+# Excerpt from reports/verification/xsim_tv.log | local paths omitted | original digest in reports/original_reports.sha256
+INFO: [VRFC 10-311] analyzing module rgb128_top
+Vivado Simulator 2019.2
+Vivado Simulator 2019.2
+PASS tv LG=4 dual_pairs=1146880 primal_samples=32768 35 sweeps each, lambda=8/5, zero dual, edge+boxed
+exit 0

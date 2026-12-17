@@ -1,0 +1,16 @@
+{
+  "source": "Stage8_RGB128 quality, inner changed from 6 to 35",
+  "profiles": {
+    "quality": {
+      "code": 3,
+      "outer": 40,
+      "inner": 35,
+      "lam": 8,
+      "end": 5,
+      "cut": 10,
+      "warm": 0,
+      "box": 2,
+      "debias": 1
+    }
+  }
+}

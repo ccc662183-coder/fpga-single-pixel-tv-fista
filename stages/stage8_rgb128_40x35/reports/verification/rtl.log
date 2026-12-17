@@ -1,0 +1,28 @@
+# Excerpt from reports/verification/rtl.log | local paths omitted | original digest in reports/original_reports.sha256
+PASS vl negative startup/order/range/profile-lock/duplicate/abort
+PASS vl inputs/synthetic quality 4570395 49152 24.0404 s_simulator
+PASS vl inputs/astronaut quality 4570395 49152 16.2283 s_simulator
+PASS vl inputs/coffee quality 4570395 49152 15.9478 s_simulator
+PASS vl inputs/rocket quality 4570395 49152 17.0276 s_simulator
+PASS vl inputs/ihc quality 4570395 49152 23.3213 s_simulator
+PASS vl inputs/ramp quality 4570395 49152 27.3379 s_simulator
+PASS vl inputs/shapes quality 4570395 49152 16.5955 s_simulator
+PASS vl inputs/chelsea quality 4570395 49152 14.7248 s_simulator
+PASS vl inputs/motorcycle_left quality 4570395 49152 15.8339 s_simulator
+PASS vl inputs/hubble_deep_field quality 4570395 49152 26.0607 s_simulator
+PASS vl inputs/retina quality 4570395 49152 21.8622 s_simulator
+PASS vl inputs/waves quality 4570395 49152 22.6773 s_simulator
+PASS vl inputs/tiles quality 4570395 49152 22.5121 s_simulator
+PASS vl inputs/zero quality 4570395 49152 19.3916 s_simulator
+PASS vl inputs/white quality 4570395 49152 19.0318 s_simulator
+PASS vl inputs/extremes quality 4570395 49152 19.0242 s_simulator
+PASS vl inputs/impulses quality 4570395 49152 19.336 s_simulator
+PASS vl inputs/uniform_rng quality 4570395 49152 22.0471 s_simulator
+PASS vl inputs/bright_text quality 4570395 49152 24.6816 s_simulator
+PASS vl inputs/row_max quality 4570395 49152 26.7617 s_simulator
+PASS vl inputs/horizontal quality 4570395 49152 42.8032 s_simulator
+PASS vl inputs/vertical quality 4570395 49152 20.7761 s_simulator
+PASS vl inputs/diagonal quality 4570395 49152 14.9186 s_simulator
+PASS vl inputs/plane_edges quality 4570395 49152 14.5774 s_simulator
+PASS vl inputs/microtiles quality 4570395 49152 14.9691 s_simulator
+PASS vl batch frames=25 components=1228800 guards=0 result=OK

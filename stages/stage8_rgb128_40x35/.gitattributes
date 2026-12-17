@@ -1,0 +1,6 @@
+# The release and Vivado build snapshots use byte-level SHA-256.
+* -text
+*.bit binary
+*.dcp binary
+*.png binary
+*.bin binary

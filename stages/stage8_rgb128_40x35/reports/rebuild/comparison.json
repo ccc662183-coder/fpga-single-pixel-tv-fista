@@ -1,0 +1,76 @@
+{
+  "part": "xc7z020clg400-2",
+  "mhz": 140,
+  "tag": "q35b",
+  "shared_build_inputs": 37,
+  "note": "Snapshot includes RTL, XDC, ROM data, build.py, build.tcl and impl.tcl. Compare every build input.",
+  "delivered": {
+    "header": {
+      "a": "rgb128_top;COMPRESS=TRUE;UserID=0XFFFFFFFF;Version=2019.2",
+      "b": "7z020clg400",
+      "c": "2026/12/15",
+      "d": "11:09:57"
+    },
+    "bytes": 2944056,
+    "sha256": "d357ac5a64782c16e71e9b5541d150c72c27900e36ede960cfb41e1f4a1ada8a",
+    "payload_bytes": 2943936,
+    "payload_sha256": "8f79449fbdb8b3977cafd5423835d6f99779594ceca900718935ff650eb5e2cb"
+  },
+  "rebuilt": {
+    "header": {
+      "a": "rgb128_top;COMPRESS=TRUE;UserID=0XFFFFFFFF;Version=2019.2",
+      "b": "7z020clg400",
+      "c": "2026/12/15",
+      "d": "12:19:05"
+    },
+    "bytes": 2944056,
+    "sha256": "bb088163f58549ae05619c037e41f7b99f8aa323b2c8ef5b0757efb0eb259c62",
+    "payload_bytes": 2943936,
+    "payload_sha256": "8f79449fbdb8b3977cafd5423835d6f99779594ceca900718935ff650eb5e2cb"
+  },
+  "payload_equal": true,
+  "equal_entire_bit": false,
+  "equal_timing": true,
+  "equal_utilization": true,
+  "timing_ns": {
+    "wns": 0.373,
+    "tns": 0.0,
+    "setup_failed": 0.0,
+    "setup_total": 125284.0,
+    "whs": 0.024,
+    "ths": 0.0,
+    "hold_failed": 0.0,
+    "hold_total": 125284.0,
+    "wpws": 2.441,
+    "tpws": 0.0,
+    "pw_failed": 0.0,
+    "pw_total": 67083.0
+  },
+  "routed": {
+    "LUT": {
+      "used": 39584.0,
+      "capacity": 53200,
+      "pct": 74.41
+    },
+    "FF": {
+      "used": 59563.0,
+      "capacity": 106400,
+      "pct": 55.98
+    },
+    "BRAM": {
+      "used": 120.5,
+      "capacity": 140,
+      "pct": 86.07
+    },
+    "DSP": {
+      "used": 160.0,
+      "capacity": 220,
+      "pct": 72.73
+    },
+    "LUT_memory": {
+      "used": 4522.0,
+      "capacity": 17400,
+      "pct": 25.99
+    }
+  }
+}

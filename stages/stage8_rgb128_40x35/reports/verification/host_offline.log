@@ -1,0 +1,25 @@
+# Excerpt from reports/verification/host_offline.log | local paths omitted | original digest in reports/original_reports.sha256
+PASS offline fixture lossless quality 49152 528 replies
+PASS offline fixture legacy quality 49152 597 replies
+PASS offline fixture compact quality 49152 522 replies
+PASS RGB128 GUI initialization + preview only
+PASS offline host IO, measurement order, short reads, sequence wrap and CRC. NO FPGA.
+PASS offline readback rules, corrupt output, CRC/status/timing/count and repeat mismatch. NO FPGA.
+PASS offline RTL replay 1 synthetic GUI measurements, file format, 49152 values
+PASS offline RTL replay 2 synthetic GUI measurements, file format, 49152 values
+PASS offline RTL replay 3 synthetic GUI measurements, file format, 49152 values
+PASS offline RTL replay 4 chelsea GUI measurements, file format, 49152 values
+PASS offline RTL replay 5 motorcycle_left GUI measurements, file format, 49152 values
+PASS offline RTL replay 6 hubble_deep_field GUI measurements, file format, 49152 values
+PASS offline RTL replay 7 retina GUI measurements, file format, 49152 values
+PASS offline RTL replay 8 waves GUI measurements, file format, 49152 values
+PASS offline RTL replay 9 tiles GUI measurements, file format, 49152 values
+PASS offline rehearsal, 9 frames, 442368 decoded components. NOT A HARDWARE TEST.
+PASS actual RTL read port row_max 966c12e5a01aa96c97d7458e5fcbc8b518c89b817f7d0d9dc2232d80a3d5d3f5
+PASS actual RTL read port horizontal 44c97c116ed575264b9409b99fcc68af00ab60eb4ae965d717a25d81ab477813
+PASS actual RTL read port vertical 02c58df86d92d0562022759ffd3b8b8f5cde0cb78c69a34a1f64eea9a600413a
+PASS actual RTL read port diagonal 7a2caa169d1cc3b053355eadd6ccb10a71a6f0b4f672a736a30054d1256e1313
+PASS actual RTL read port plane_edges 29b7da6301bc2f5b8191f5bdebdae99a84fd984ece4f17e92f80a1c026ca85d6
+PASS actual RTL read port microtiles 1e2e061235da4412c8162127f5cbc8eb50ef56cd68839da3b9460f8f6ea18cd3
+PASS additional mask stress: 6 frames, 294912 actual RTL components match NumPy
+PASS host files, negative acceptance, mask stress, nine replayed transactions and GUI startup, offline only.

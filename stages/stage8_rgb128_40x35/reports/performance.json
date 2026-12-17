@@ -1,0 +1,212 @@
+{
+  "clock_hz": 140000000,
+  "profile": "quality",
+  "lanes": 16,
+  "frame_cycles": 4570395,
+  "plane_cycles": 1523465,
+  "rtl_test_count": 6,
+  "rtl_frames": 25,
+  "rtl_components": 1228800,
+  "test_psnr_db": 30.538126625788507,
+  "test_ssim": 0.9165238165757614,
+  "stimulus": "simulated noiseless Hadamard",
+  "source": "Verilator, Q11 values sampled at the RTL host read port",
+  "board_tested": false,
+  "part": "xc7z020clg400-2",
+  "clock_mhz": 140,
+  "parameters": {
+    "code": 3,
+    "outer": 40,
+    "inner": 35,
+    "lam": 8,
+    "end": 5,
+    "cut": 10,
+    "warm": 0,
+    "box": 2,
+    "debias": 1
+  },
+  "bitstream_sha256": "d357ac5a64782c16e71e9b5541d150c72c27900e36ede960cfb41e1f4a1ada8a",
+  "timing_ns": {
+    "wns": 0.373,
+    "tns": 0.0,
+    "setup_failed": 0.0,
+    "setup_total": 125284.0,
+    "whs": 0.024,
+    "ths": 0.0,
+    "hold_failed": 0.0,
+    "hold_total": 125284.0,
+    "wpws": 2.441,
+    "tpws": 0.0,
+    "pw_failed": 0.0,
+    "pw_total": 67083.0
+  },
+  "fully_routed": 88272,
+  "drc_warnings": 1,
+  "methodology_advisories": 18,
+  "vectorless_power_W": {
+    "total": 2.862,
+    "dynamic": 2.668,
+    "static": 0.194
+  },
+  "synthesis": {
+    "LUT": {
+      "used": 43643.0,
+      "capacity": 53200,
+      "pct": 82.04
+    },
+    "FF": {
+      "used": 59551.0,
+      "capacity": 106400,
+      "pct": 55.97
+    },
+    "BRAM": {
+      "used": 120.5,
+      "capacity": 140,
+      "pct": 86.07
+    },
+    "DSP": {
+      "used": 160.0,
+      "capacity": 220,
+      "pct": 72.73
+    },
+    "LUT_memory": {
+      "used": 7098.0,
+      "capacity": 17400,
+      "pct": 40.79
+    }
+  },
+  "routed": {
+    "LUT": {
+      "used": 39584.0,
+      "capacity": 53200,
+      "pct": 74.41
+    },
+    "FF": {
+      "used": 59563.0,
+      "capacity": 106400,
+      "pct": 55.98
+    },
+    "BRAM": {
+      "used": 120.5,
+      "capacity": 140,
+      "pct": 86.07
+    },
+    "DSP": {
+      "used": 160.0,
+      "capacity": 220,
+      "pct": 72.73
+    },
+    "LUT_memory": {
+      "used": 4522.0,
+      "capacity": 17400,
+      "pct": 25.99
+    }
+  },
+  "RTL": {
+    "lanes": 16,
+    "K": 40,
+    "T": 35,
+    "plane": 1523465,
+    "total": 4570395,
+    "wall": 4570395,
+    "fwht_groups": 254976,
+    "tv_busy": 4424640
+  },
+  "per_plane": {
+    "init": 2098,
+    "cycles_per_outer": 37981,
+    "final_dc": 2126,
+    "retire": 1
+  },
+  "TV_projections": 68812800,
+  "core_seconds": 0.03264567857142857,
+  "equivalent_frames_per_compute_second": 30.631925686948282,
+  "RGB_pixels_per_compute_second": 501873.47045496065,
+  "projections_per_compute_second": 2107868575.9108348,
+  "FWHT_transforms": 249,
+  "FWHT_butterflies": 28557312,
+  "FWHT_add_sub": 57114624,
+  "TV_full_dual_sweeps": 4200,
+  "TV_primal_evaluations": 70778880,
+  "projection_slot_use": 0.9410127571030513,
+  "native_firmware": "S8V6",
+  "core_time_note": "RTL clocks / post-route frequency. Excludes UART, optics and host.",
+  "prior_40x6": {
+    "cycles": 1006875,
+    "projections": 11796480,
+    "psnr_test": 30.53119903571947,
+    "ssim_test": 0.9166899530143323,
+    "routed": {
+      "LUT": {
+        "used": 39807.0,
+        "capacity": 53200,
+        "pct": 74.83
+      },
+      "FF": {
+        "used": 59525.0,
+        "capacity": 106400,
+        "pct": 55.94
+      },
+      "BRAM": {
+        "used": 120.5,
+        "capacity": 140,
+        "pct": 86.07
+      },
+      "DSP": {
+        "used": 160.0,
+        "capacity": 220,
+        "pct": 72.73
+      },
+      "LUT_memory": {
+        "used": 4527.0,
+        "capacity": 17400,
+        "pct": 26.02
+      }
+    },
+    "workload_ratio": 5.833333333333333,
+    "cycle_ratio": 4.539188081936685,
+    "projection_throughput_ratio": 1.2851050073352521
+  },
+  "div100": {
+    "clock_hz": 140000000,
+    "profile": "quality",
+    "lanes": 16,
+    "frame_cycles": 4570395,
+    "plane_cycles": 1523465,
+    "rtl_test_count": 100,
+    "rtl_frames": 100,
+    "rtl_components": 4915200,
+    "test_psnr_db": 26.00759286289442,
+    "test_ssim": 0.8714456962770835,
+    "stimulus": "simulated noiseless Hadamard",
+    "source": "Verilator, Q11 values sampled at the RTL host read port",
+    "board_tested": false,
+    "parent_reference": "Stage8_RGB128 40x6 fixed-point C++ model",
+    "delta_psnr_db": -0.008175902951482038,
+    "delta_ssim": -0.0003308314093342235,
+    "psnr_declines": 99,
+    "psnr_delta_quantiles": {
+      "0": -0.02616193113508558,
+      "5": -0.021765613295581153,
+      "25": -0.010860839654969645,
+      "50": -0.006816146084805297,
+      "75": -0.004177810101003487,
+      "95": -0.0015834296200667466,
+      "100": 0.00015398882313633067
+    },
+    "psnr_worst": "div0862",
+    "ssim_declines": 96,
+    "ssim_delta_quantiles": {
+      "0": -0.0010136812082667257,
+      "5": -0.0007918152912558096,
+      "25": -0.0004561189665742704,
+      "50": -0.00030805621217322443,
+      "75": -0.00016843088389395522,
+      "95": -4.4990577026543654e-05,
+      "100": 0.00015863431355866986
+    },
+    "ssim_worst": "div0833"
+  },
+  "rtl_frames_total": 125,
+  "rtl_components_total": 6144000
+}

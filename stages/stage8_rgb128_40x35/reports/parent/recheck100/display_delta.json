@@ -1,0 +1,44 @@
+{
+  "method": "Absolute difference of displayed uint8 RGB levels on 100 pairs of RTL readbacks. Conversion (255*Q11+1024)//2048, 0..255. No resizing.",
+  "components": {
+    "total": 4915200,
+    "unchanged": 3763718,
+    "le_one": 4862124,
+    "le_two": 4907698,
+    "max_delta": 9,
+    "mean_abs_levels": 0.24695210774739584,
+    "histogram": [
+      3763718,
+      1098406,
+      45574,
+      6135,
+      1076,
+      219,
+      48,
+      20,
+      3,
+      1
+    ]
+  },
+  "pixels_using_maximum_channel_delta": {
+    "total": 1638400,
+    "unchanged": 784466,
+    "le_one": 1589869,
+    "le_two": 1631179,
+    "max_delta": 9,
+    "mean_abs_levels": 0.5562799072265625,
+    "histogram": [
+      784466,
+      805403,
+      41310,
+      5886,
+      1048,
+      215,
+      48,
+      20,
+      3,
+      1
+    ]
+  },
+  "worst_mean_abs_frame": "div0821"
+}

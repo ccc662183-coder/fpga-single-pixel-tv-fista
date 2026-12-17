@@ -1,0 +1,3 @@
+sample,firmware,clock_hz,baud,outer,inner,lanes,starts,load_packets,read_replies,red,green,blue,cycles,core_ms,session_s,crc_errors,link_faults,error,flags,channel,mask,last_index,offline_q11_matched,jtag_programmed_this_run,bitstream_hash_recorded
+1,S8V6,140000000,1000000,40,35,16,1,129,384,1523465,1523465,1523465,4570395,32.645679,0.986772,0,0,0,20,2,7,39,49152,0,0
+2,S8V6,140000000,1000000,40,35,16,1,129,384,1523465,1523465,1523465,4570395,32.645679,0.770443,0,0,0,20,2,7,39,49152,0,0

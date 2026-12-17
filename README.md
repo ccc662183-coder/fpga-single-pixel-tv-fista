@@ -1,10 +1,12 @@
 # 基于 FPGA 的压缩单像素成像与 TV-FISTA 迭代重建加速系统
 
-高性能计算单元课程项目。单像素成像用序列化的空间编码测量替代逐像素探测，在欠采样时，利用图像梯度的稀疏性约束恢复。项目把 **64×64 与 128×128 灰度和 RGB、每通道 25% Hadamard 测量、每通道 40×35 轮 TV-FISTA** 的重建放在 AX7020 的 PL 上运行，并用板端逐像素读回验证其定点行为。当前项目中的测量来自数字图像的模拟编码，**没有自建真实光学采集链路**。
+高性能计算单元课程项目。单像素成像用序列化的空间编码测量替代逐像素探测，在欠采样时，利用图像梯度的稀疏性约束恢复。项目把 **64×64 与 128×128 灰度和 RGB、每通道 25% Hadamard 测量、每通道 40×35 轮 TV-FISTA** 的重建放在 AX7020 的 PL 上运行，分别用仿真和板端逐项读回检查定点结果。当前项目中的测量来自数字图像的模拟编码，**没有自建真实光学采集链路**。
 
-**English:** An FPGA accelerator for 64×64 and 128×128 grayscale and RGB compressive image reconstruction on the ALINX AX7020. The RGB designs autonomously schedule R, G and B on one fixed-point TV-FISTA core. The archived benchmark runs match the fixed-point reference bit for bit. Their measurements were generated digitally.
+**English:** An FPGA accelerator for 64×64 and 128×128 grayscale and RGB compressive image reconstruction on the ALINX AX7020. The RGB designs autonomously schedule R, G and B on one fixed-point TV-FISTA core. The archived benchmark runs match the fixed-point reference bit for bit. The latest 128×128 RGB design uses 16 spatial lanes at 140 MHz. Its 4,570,395 core cycles correspond to 32.646 ms per RGB frame, excluding UART. Measurements are generated digitally.
 
-**最新进展**　[Stage-8 v1.2](stages/stage8_rgb128_autonomous_v1_2_bram) 在 AX7020 上完成 128×128 彩色自主重建。合成样例的 49,152 个颜色分量全部匹配定点黄金值。[四模式 GUI](stages/four_mode_fpga_gui_v1_1/README.md) · [复现实验](docs/stage7-8.md) · [实板记录](results/stage8/rgb8_20261210_170343/board_report.json)
+**当前优化版**　[Stage-8 S8V6 源码与复现](stages/stage8_rgb128_40x35/) · [RTL](stages/stage8_rgb128_40x35/rtl/) · [Vivado 工程](stages/stage8_rgb128_40x35/vivado/Stage8_RGB128_40x35.xpr) · [配套 GUI](stages/stage8_rgb128_40x35/host/stage8_gui.py)。在 128×128 RGB 和 40×35 迭代下，16 路空间并行实现每帧 **4,570,395 拍，32.646 ms @ 140 MHz**。这是核心时间，串口仍为 1 Mbps。
+
+**早期板级基线**　[Stage-8 v1.2](stages/stage8_rgb128_autonomous_v1_2_bram) 在 AX7020 上完成 128×128 彩色自主重建。合成样例的 49,152 个颜色分量全部匹配定点黄金值。[四模式 GUI](stages/four_mode_fpga_gui_v1_1/README.md) · [复现实验](docs/stage7-8.md) · [实板记录](results/stage8/rgb8_20261210_170343/board_report.json)
 
 ## 系统架构与算法
 
@@ -17,8 +19,8 @@
 - 将 64×64 图像按行展开为 4096 点，`W = H₄₀₉₆ / 64`（Sylvester 自然序）；`M` 按冻结的 low-sequency 掩码选 1024 点，`A = MW`，输入为 `y = Ax`。RTL 复用 4096 点 FWHT 计算正变换与伴随变换，之后算术右移 6 位。
 - 128×128 版本使用 16,384 点 FWHT，每通道选择 4,096 个系数，归一化改为算术右移 7 位。硬件与软件均按自然索引升序装载测量。
 - 重建目标为 `minₓ ½ ‖Ax − y‖₂² + λ TV(x)`。FISTA 每轮先计算数据一致性梯度 `Aᵀ(Az − y)`，再做各向同性 TV 近端更新和 Nesterov 动量更新；外迭代 40 次，每次 TV 对偶更新 35 次。
-- 图像与对偶变量为 signed Q5.11，测量与 FWHT 工作值为 signed S32.F11。已验证硬件 `λ = 20/2048`。固定掩码、动量 ROM、输入及对应黄金向量随各阶段保留，不能混用不同阶段的数值契约。
-- **平台：** ALINX AX7020 / `xc7z020clg400-2`，PL 核心 50 MHz，UART 1 Mbps、8N1；不依赖 PS/DDR。**工具：** Vivado 2019.2、XSim，Python；GUI 使用 Tkinter 或 PySide6，串口使用 pyserial。
+- 图像与对偶变量为 signed Q5.11，测量与 FWHT 工作值为 signed S32.F11。早期硬件 `λ = 20/2048`。S8V6 前 10 轮使用 `8/2048`，后 30 轮使用 `5/2048`，并增加末次数据一致性校正。固定掩码、动量 ROM、输入及对应黄金向量随各阶段保留，不能混用不同阶段的数值契约。
+- **平台：** ALINX AX7020 / `xc7z020clg400-2`，早期 PL 核心 50 MHz，S8V6 通过 MMCM 由 50 MHz 产生 140 MHz。UART 1 Mbps、8N1，不依赖 PS/DDR。**工具：** Vivado 2019.2、XSim，Python；GUI 使用 Tkinter 或 PySide6，串口使用 pyserial。
 
 ## 开发阶段
 
@@ -43,6 +45,7 @@
 | [7D](stages/stage7d_tvprox128) / [7E](stages/stage7e_fista128) | TV Prox 单步、35 步与 TV-FISTA 单轮集成仿真通过。完整 40 轮见 7F 板测。 |
 | [7F](stages/stage7f_gray128_uart) / [灰度 GUI](stages/Stage7F_128x128_GUI) | SP7F 灰度板级工程，三组 128×128 输入逐项匹配，连续复用通过。 |
 | [8 v1.2](stages/stage8_rgb128_autonomous_v1_2_bram) | RGB8 单核自主调度、存储优化、串口仿真、实现及 128×128 彩色实板对拍通过。 |
+| [8 S8V6](stages/stage8_rgb128_40x35/) | 16 路并行、流式 FWHT、TV 投影流水线、时钟门控。完成 125 帧 RTL 回归及布局布线，另有两份 S8V6 串口记录的离线复核。 |
 | [四模式 GUI v1.1](stages/four_mode_fpga_gui_v1_1) | 四套固件统一入口，支持 JTAG 编程与 UART 读回。四种协议有离线测试，RGB128 有实板导出。 |
 
 64×64 核心 RTL 以 `tv_fista_top_q11` 为顶层，调度 `data_consistency_fista_q11` 和 `tv_prox64_bram_q11`；前者调用 `fwht_q11_stage2` / `fwht_inplace`，后者调用 `tv_dual_project_q11` 并使用单双端口 BRAM。Stage-5B 的 `stage5b_uart_fista_top` 外包 UART RX/TX、FIFO、分包、CRC 与事务控制。各阶段独立构建，不要把同名 RTL 加入同一个工程。另见 [复现指南](docs/reproduce.md) 和 [早期原型](history/README.md)。
@@ -84,7 +87,7 @@ PC 拆分 R/G/B，按同一掩码分别生成 1,024 个 Hadamard 测量；上板
 
 方案 B 不使用三核心并行，也不宣称三倍计算加速。[合成彩图实板记录](results/stage6b/scheme_b_synthetic/board_report.json)显示 R/G/B 分别为 **191,673,749 / 169,716,957 / 159,273,641** 周期，累计 **520,664,347** 周期，约 **10.413 秒 @ 50 MHz**（不含 UART 和 PC 等待）。完成掩码为 `111`，三个通道共 **12,288/12,288** 个读回像素精确匹配。实现资源为 **5,182 LUT / 1,802 FF / 38 BRAM Tile / 4 DSP**（布局后报告）；布线后 **WNS +7.268 ns / WHS +0.081 ns / TNS = THS = 0**。详见[方案 B 技术与验证说明](docs/stage6b-rgb.md)。
 
-### Stage-7F 与 Stage-8 的 128×128 实板结果
+### Stage-7F 与 Stage-8 v1.2 的 128×128 实板结果
 
 | 固件与输入 | 输出分量匹配数 | 核心周期 | 50 MHz 换算（秒） |
 | --- | ---: | ---: | ---: |
@@ -101,9 +104,17 @@ RGB8 接收 198 个输入包、一次 START，由 PL 用一套 TV-FISTA 核心�
 
 在仓库根目录运行 `python scripts/verify_stage78_results.py`，无需开发板即可复核存档。输入由数字图像生成，合成彩图从 64×64 样例缩放，不能据此推断真实场景分辨率或一般画质。
 
+### Stage-8 S8V6 的 128×128 RGB 加速实现
+
+RGB 三通道顺序复用 16 路并行阵列。每帧在 PL 上完成 249 次 16,384 点 FWHT 和 68,812,800 次二维投影。[逐轮记录](stages/stage8_rgb128_40x35/reports/verification/iterations.csv) 对应 120 轮外迭代。[布线后结果](stages/stage8_rgb128_40x35/docs/实现与时序.md) 为 39,584 LUT、59,563 FF、120.5 BRAM Tile、160 DSP，WNS +0.373 ns、WHS +0.024 ns。
+
+- [RTL 仿真](stages/stage8_rgb128_40x35/reports/) 的 25 帧回归及 100 帧留出集共 6,144,000 个 Q11 分量，全部与本版定点结果匹配。
+- [两次 GUI 导出的串口记录](stages/stage8_rgb128_40x35/reports/uart/) 都报告 4,570,395 拍，合计 98,304 个分量经离线复算全部匹配。每次会话分别为 0.986772 s 和 0.770443 s。记录未包含同次 JTAG 下载及位流散列，无法确认当时加载的具体文件。
+- S8V6 和 v1.2 保留相同的采样率和迭代次数。正则系数、限幅和末次校正有所不同，请分别使用对应的参考算法和上位机。[架构与计算口径](stages/stage8_rgb128_40x35/docs/计算与计数口径.md) · [画质与验证范围](stages/stage8_rgb128_40x35/docs/画质与验证范围.md)
+
 ## GUI 与复现
 
-优先使用[四模式上位机](stages/four_mode_fpga_gui_v1_1/README.md)。支持两种分辨率、原生灰度与 RGB、导入测量、直接反投影预览和板端结果保存。四个模式对应四套独立固件。仓库提供 Vivado 源工程和原固件哈希，上板前需构建并选择对应的 `.bit`。
+**S8V6** 使用[专用上位机](stages/stage8_rgb128_40x35/host/stage8_gui.py) 和 [40×35 构建说明](stages/stage8_rgb128_40x35/docs/复现与测试.md)。源码版需在本地生成并校验位流。早期四种固件使用[四模式上位机](stages/four_mode_fpga_gui_v1_1/README.md)。支持两种分辨率、原生灰度与 RGB、导入测量、直接反投影预览和板端结果保存。四个模式对应四套独立固件。仓库提供 Vivado 源工程和原固件哈希，上板前需构建并选择对应的 `.bit`。
 
 ```powershell
 Set-Location stages/four_mode_fpga_gui_v1_1
@@ -146,6 +157,6 @@ python stage5d_gui.py
 
 ## 限制与路线
 
-- 已支持 64×64 与 128×128 灰度及 RGB、固定掩码和每通道 25% 采样。后续优先复核复位时序、BRAM 余量和四模式切换。尚未完成 RGB 三核心并行方案 C、真实光学采集（DMD、光电标定、差分测量），也没有第三方真实光学数据通过独立验证的结论。
+- 已支持 64×64 与 128×128 灰度及 RGB、固定掩码和每通道 25% 采样。后续可对 S8V6 补做具备 JTAG 下载凭据的连续多帧验收，复核复位时序与保持余量。尚未完成 RGB 三核心并行方案 C、真实光学采集（DMD、光电标定、差分测量），也没有第三方真实光学数据通过独立验证的结论。
 - Stage-6A 的归档仅说明四张基准图上的软件趋势；后续用留出图像及真实测量验证泛化，再评估 RTL 的参数可配置化。改变 λ 会影响对偶更新中的常数关系，不能只替换一个数就沿用现有 PASS 结论。
 - 不提供 CPU 对照加速比；不把软件 PSNR/SSIM、模拟测量或离线 GUI 自检当作上板性能或光学验证。

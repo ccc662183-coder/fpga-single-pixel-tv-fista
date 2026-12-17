@@ -1,0 +1,6 @@
+# Excerpt from reports/verification/xsim_codec.log | local paths omitted | original digest in reports/original_reports.sha256
+INFO: [VRFC 10-311] analyzing module rgb128_top
+Vivado Simulator 2019.2
+Vivado Simulator 2019.2
+PASS codec 12288 signed input + 4 atomic rejects, 384 rows / 49152 Q11 outputs, payload bytes=      74204 max row cycles=       3220
+exit 0

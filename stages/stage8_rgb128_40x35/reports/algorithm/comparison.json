@@ -1,0 +1,124 @@
+{
+  "parent": "Stage8_RGB128 quality 40x6",
+  "release": "S8V6 quality 40x35",
+  "selection_hash": "9603e97ffd90bd15795955fb423fcb8ab797ecbced0572b048124a8f54598cdc",
+  "sets": {
+    "test": {
+      "n": 6,
+      "old_psnr_db": 30.53119903571947,
+      "new_psnr_db": 30.538126625788507,
+      "delta_psnr_db": 0.00692759006903465,
+      "psnr_db_distribution": {
+        "worst_image": "chelsea",
+        "worst": -0.019435155534264226,
+        "best_image": "tiles",
+        "best": 0.08823369293286021,
+        "median": -0.007677328736081179,
+        "decreased": 4,
+        "increased": 2,
+        "unchanged": 0
+      },
+      "old_ssim": 0.9166899530143323,
+      "new_ssim": 0.9165238165757614,
+      "delta_ssim": -0.00016613643857092222,
+      "ssim_distribution": {
+        "worst_image": "retina",
+        "worst": -0.0004956516798914068,
+        "best_image": "tiles",
+        "best": 0.00028000670825167884,
+        "median": -0.00020853083205940592,
+        "decreased": 4,
+        "increased": 2,
+        "unchanged": 0
+      }
+    },
+    "dev": {
+      "n": 7,
+      "old_psnr_db": 35.089064846115775,
+      "new_psnr_db": 34.39294531618588,
+      "delta_psnr_db": -0.696119529929895,
+      "psnr_db_distribution": {
+        "worst_image": "ramp",
+        "worst": -4.831215073013297,
+        "best_image": "shapes",
+        "best": 0.050561043686414564,
+        "median": -0.010153808983726975,
+        "decreased": 6,
+        "increased": 1,
+        "unchanged": 0
+      },
+      "old_ssim": 0.9359079553177424,
+      "new_ssim": 0.9351016216602438,
+      "delta_ssim": -0.0008063336574985401,
+      "ssim_distribution": {
+        "worst_image": "ramp",
+        "worst": -0.003816821286182104,
+        "best_image": "shapes",
+        "best": 0.0005201775452066126,
+        "median": -0.0003070992172090614,
+        "decreased": 6,
+        "increased": 1,
+        "unchanged": 0
+      }
+    },
+    "selection80": {
+      "n": 80,
+      "old_psnr_db": 26.857891323025836,
+      "new_psnr_db": 26.847997935158496,
+      "delta_psnr_db": -0.009893387867337022,
+      "psnr_db_distribution": {
+        "worst_image": "div0781",
+        "worst": -0.05690616622695188,
+        "best_image": "div0771",
+        "best": -0.0014534380409969572,
+        "median": -0.007225540618616577,
+        "decreased": 80,
+        "increased": 0,
+        "unchanged": 0
+      },
+      "old_ssim": 0.8810273270587997,
+      "new_ssim": 0.880638122823145,
+      "delta_ssim": -0.0003892042356545458,
+      "ssim_distribution": {
+        "worst_image": "div0750",
+        "worst": -0.0010984139857441733,
+        "best_image": "div0761",
+        "best": -6.807634325189937e-05,
+        "median": -0.0003594047508889142,
+        "decreased": 80,
+        "increased": 0,
+        "unchanged": 0
+      }
+    },
+    "holdout100": {
+      "n": 100,
+      "old_psnr_db": 26.01576876584591,
+      "new_psnr_db": 26.00759286289443,
+      "delta_psnr_db": -0.008175902951482038,
+      "psnr_db_distribution": {
+        "worst_image": "div0862",
+        "worst": -0.02616193113508558,
+        "best_image": "div0828",
+        "best": 0.00015398882313633067,
+        "median": -0.006816146084805297,
+        "decreased": 99,
+        "increased": 1,
+        "unchanged": 0
+      },
+      "old_ssim": 0.8717765276864179,
+      "new_ssim": 0.8714456962770837,
+      "delta_ssim": -0.0003308314093342235,
+      "ssim_distribution": {
+        "worst_image": "div0833",
+        "worst": -0.0010136812082667257,
+        "best_image": "div0868",
+        "best": 0.00015863431355866986,
+        "median": -0.00030805621217322443,
+        "decreased": 96,
+        "increased": 4,
+        "unchanged": 0
+      }
+    }
+  },
+  "board_tested": false
+}

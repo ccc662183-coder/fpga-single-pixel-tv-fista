@@ -1,0 +1,2 @@
+# Excerpt from reports/verification/ide/open.log | local paths omitted | original digest in reports/original_reports.sha256
+PASS relocated inputs 36 part=xc7z020clg400-2 synth_top=rgb128_top simulation_top=tb_engine

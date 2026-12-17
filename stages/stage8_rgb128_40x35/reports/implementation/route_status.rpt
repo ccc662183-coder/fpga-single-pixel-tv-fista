@@ -1,0 +1,12 @@
+# Excerpt from reports/implementation/route_status.rpt | host information omitted | original digest in reports/original_reports.sha256
+Design Route Status
+                                               :      # nets :
+   ------------------------------------------- : ----------- :
+   # of logical nets.......................... :      148766 :
+       # of nets not needing routing.......... :       60494 :
+           # of internally routed nets........ :       60442 :
+           # of nets with no loads............ :          52 :
+       # of routable nets..................... :       88272 :
+           # of fully routed nets............. :       88272 :
+       # of nets with routing errors.......... :           0 :
+   ------------------------------------------- : ----------- :

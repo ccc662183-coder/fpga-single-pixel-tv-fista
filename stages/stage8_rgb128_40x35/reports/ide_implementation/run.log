@@ -1,0 +1,14 @@
+# Excerpt from reports/ide_implementation/run.log | local paths omitted | original digest in reports/original_reports.sha256
+PASS XPR targets, 36 relative files and synthesis settings
+PROJECT_INPUTS 36 xc7z020clg400-2 rgb128_top tb_engine
+GENERICS LG=4 MHZ=140 BAUD=1000000 GATE=1
+PHYSOPT 1 Default
+SYNTH_RUN synth_design Complete!
+ROM_LOADED fista_beta_q15.hex
+ROM_LOADED lane_16.hex
+ROM_LOADED mask_16.hex
+ROM_LOADED inv2048.hex
+IMPL_RUN route_design Complete!
+IDE_RESULT wns=0.373 whs=0.024 drc_errors=0 unrouted=0
+PASS IDE project through route_design, no programming or bitstream generation
+PASS Vivado IDE build [local path removed]

@@ -1,0 +1,15 @@
+{
+  "clock_hz": 140000000,
+  "profile": "quality",
+  "lanes": 16,
+  "frame_cycles": 4570395,
+  "plane_cycles": 1523465,
+  "rtl_test_count": 6,
+  "rtl_frames": 25,
+  "rtl_components": 1228800,
+  "test_psnr_db": 30.538126625788507,
+  "test_ssim": 0.9165238165757614,
+  "stimulus": "simulated noiseless Hadamard",
+  "source": "Verilator, Q11 values sampled at the RTL host read port",
+  "board_tested": false
+}

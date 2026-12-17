@@ -1,0 +1,39 @@
+# Excerpt from reports/verification/uart_final.log | local paths omitted | original digest in reports/original_reports.sha256
+86ef32091903e4c089672a50ac2b44cb3a359cb0573993e119b2e8c510cfac43  rtl/uart_crc16.v
+36ce04ec73146e8ce0f74f4114058db5a20fd4543fbb35a7134907bab10ff521  rtl/uart_fifo.v
+bd9121e9ee92bc62c9002791c6ec63e25628511806caa6ee448b9e133a319570  rtl/uart_packet_rx.v
+876e836c346ad0dfdf5d214b3b00a543ef8c0fd539efa9e16c220a970b384ac4  rtl/uart_packet_tx.v
+4a7cc2bc19139992e1ad9fbdcf86c9b9da3373a4b088d91eb845790e49662659  rtl/uart_rx.v
+f2f4d11fd31aed0545dd89445e1efd4e69f27fe79aae9bc3cc65c38ee8bb7126  rtl/uart_tx.v
+d28a8917d6b3f560daee2d5abe54b7e8bd318de5073e5e91d73165869a2f6dfb  rtl/rgb128_link.sv
+c8ed5f7b40b334af19a03decf0e92d793ab67accc348b79dd02d882ed447616d  rtl/rgb128_top.sv
+979009e73a3616acafa7517c3762aee8c69d8817bad26795e394cc3cb538d182  rtl/s8_00_metadata.sv
+98f336ecb852124e5b0c4b546ea81756e79588c4dc8dab256db9922ddabda7d4  rtl/s8_dc.sv
+df1a34cbe6875183cfac60b3aa24bf42ca3157aa04902153df16d9a6cc20bacb  rtl/s8_delay.sv
+1a882cfc9ead65e88599ff7559c4a151da49c955e154378a0ceffe74e0551489  rtl/s8_engine.sv
+ae514a8e9d1019dd939a5c6142484cadc6e47dd18905a2580a354c1cffad5c65  rtl/s8_fwht.sv
+441529e14fe9122d21ddde9cb2eb1f39f8893f05b4140a96afc3d50cfb90a26b  rtl/s8_input.sv
+4f95631692e412cfc5b3e3a1d5cdb673becbc9a5491df2ed4d2f06e6896a8419  rtl/s8_iteration.sv
+378592f457baa707727fb23c5a3158959767dfa2a3dfffb8595637f44084ca37  rtl/s8_output.sv
+c4bf1f601cd8b2e7501bd7578d541e9c84c1cf7247ab98076bc1329cb9dd20f8  rtl/s8_project.sv
+099dfa08f44f7214cfa89e9db0ae7de13291b1c5d572aee00549319c05187121  rtl/s8_quotient.sv
+902eab04c4a21a7d2dfd197d66a22b71024cbc9362691f50b861b06322396fba  rtl/s8_rice.sv
+ebf411ddace58ed79c31638c21845b40cf9041c9a6bd4c97f485c3c718c7b142  rtl/s8_sdp.sv
+d27b65301ae3c5395c6db26d7d5e779758e3a43e5b862af286ccc42f6d909ae3  rtl/s8_stream.sv
+01b504e178905accfa0912d6f8bfb4a0bffd3357710c0343c9c7bfacc7e67909  rtl/s8_tv.sv
+e3e40ad230a548b18b5f74a7ec343ec059cbbb49deb7eb0f7307d58863c7fbb1  rtl/s8_tv_lane.sv
+ef2f14ed33d467eea542ce5c9bb3dd2d2fd10dded7571e73cc502022ba32bb30  rtl/s8_unpack.sv
+46ebb1f69bdf47397d636770452a55073be79749c9162dffa2f8932e8f790c0d  sim/tb_uart.sv
+PASS full serial compile
+WIRE preflight legacy/caps/reset/CRC/echo/control PASS
+WIRE preflight at           1 Mbps OK
+WIRE lossless load ch=0 words=       4096 time=         84426500000
+WIRE lossless load ch=1 words=       4096 time=        151947500000
+WIRE lossless load ch=2 words=       4096 time=        217408500000
+WIRE_DONE ticks=   4570395 wall=    4570395 time=        250570818000
+WIRE lossless output ch=          0 matched=      16384 time=        374555817000
+WIRE lossless output ch=          1 matched=      32768 time=        485410817000
+WIRE lossless output ch=          2 matched=      49152 time=        587506817000
+PROFILE LOSSLESS upload=      18476 ACK=1806 read=      32677 read_command=10
+PROFILE UART load_ns=203755000 read_ns=332886000 ticks=4570395 sim_session_ns=573432317 active_clock_edges=5481662
+PASS UART lanes=16 mode=3 MHz=140 Mbps=1 compact=2 packets=544 matched=49152

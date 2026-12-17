@@ -1,0 +1,24 @@
+# Excerpt from reports/verification/xsim_gated.log | local paths omitted | original digest in reports/original_reports.sha256
+INFO: [VRFC 10-311] analyzing module rgb128_top
+Vivado Simulator 2019.2
+Vivado Simulator 2019.2
+IDLE_CHECK t=             1878000 active=1 requests=          0 replies=          0 state= 0 running=0 ce=0 pkt=0 ready=1
+IDLE_CHECK t=             3278000 active=1 requests=          1 replies=          1 state= 0 running=0 ce=0 pkt=0 ready=1
+IDLE_CHECK t=            11449000 active=1 requests=          3 replies=          3 state= 0 running=0 ce=0 pkt=0 ready=1
+IDLE_CHECK t=            15298000 active=1 requests=          3 replies=          3 state= 0 running=0 ce=0 pkt=0 ready=1
+IDLE_CHECK t=            18326000 active=1 requests=          5 replies=          5 state= 0 running=0 ce=0 pkt=0 ready=1
+CLOCK loaded channel=0 cycles=21529
+CLOCK loaded channel=1 cycles=42112
+CLOCK loaded channel=2 cycles=62283
+IDLE_CHECK t=           809698000 active=1 requests=        135 replies=        135 state= 0 running=0 ce=0 pkt=0 ready=1
+CLOCK completed channel=0 count=1523465 wall=1523465 edges=1523465
+CLOCK completed channel=1 count=3046930 wall=3046930 edges=3046930
+CLOCK completed channel=2 count=4570395 wall=4570395 edges=4570395
+IDLE_CHECK t=         33456212000 active=1 requests=        137 replies=        137 state= 0 running=0 ce=0 pkt=0 ready=0
+CLOCK output channel=0 rows=128
+CLOCK output channel=1 rows=128
+CLOCK output channel=2 rows=128
+IDLE_CHECK t=         40676584000 active=1 requests=        139 replies=        522 state= 0 running=0 ce=0 pkt=0 ready=0
+IDLE_CHECK t=         40677984000 active=1 requests=        140 replies=        523 state= 0 running=0 ce=0 pkt=0 ready=1
+PASS gated TOP MMCM BUFGCE quality ticks=4570395 wall=4570395 starts=1 matched=49152 packets=523 byte interface, no PHY
+exit 0

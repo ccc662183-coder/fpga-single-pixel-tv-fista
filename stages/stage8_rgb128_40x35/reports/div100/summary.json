@@ -1,0 +1,40 @@
+{
+  "clock_hz": 140000000,
+  "profile": "quality",
+  "lanes": 16,
+  "frame_cycles": 4570395,
+  "plane_cycles": 1523465,
+  "rtl_test_count": 100,
+  "rtl_frames": 100,
+  "rtl_components": 4915200,
+  "test_psnr_db": 26.00759286289442,
+  "test_ssim": 0.8714456962770835,
+  "stimulus": "simulated noiseless Hadamard",
+  "source": "Verilator, Q11 values sampled at the RTL host read port",
+  "board_tested": false,
+  "parent_reference": "Stage8_RGB128 40x6 fixed-point C++ model",
+  "delta_psnr_db": -0.008175902951482038,
+  "delta_ssim": -0.0003308314093342235,
+  "psnr_declines": 99,
+  "psnr_delta_quantiles": {
+    "0": -0.02616193113508558,
+    "5": -0.021765613295581153,
+    "25": -0.010860839654969645,
+    "50": -0.006816146084805297,
+    "75": -0.004177810101003487,
+    "95": -0.0015834296200667466,
+    "100": 0.00015398882313633067
+  },
+  "psnr_worst": "div0862",
+  "ssim_declines": 96,
+  "ssim_delta_quantiles": {
+    "0": -0.0010136812082667257,
+    "5": -0.0007918152912558096,
+    "25": -0.0004561189665742704,
+    "50": -0.00030805621217322443,
+    "75": -0.00016843088389395522,
+    "95": -4.4990577026543654e-05,
+    "100": 0.00015863431355866986
+  },
+  "ssim_worst": "div0833"
+}
